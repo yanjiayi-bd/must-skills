@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.2.3-1",
-    "lastTouchedAt": "2026-02-07T15:38:05.339Z"
+    "lastTouchedVersion": "2026.3.2",
+    "lastTouchedAt": "2026-03-04T08:11:12.570Z"
   },
   "wizard": {
     "lastRunAt": "2026-02-05T16:16:05.545Z",
@@ -10,8 +10,8 @@
     "lastRunMode": "local"
   },
   "browser": {
-    "color": "#00AA00",
     "enabled": true,
+    "color": "#00AA00",
     "executablePath": "/root/.cache/ms-playwright/chromium-1208/chrome-linux64/chrome",
     "headless": false,
     "noSandbox": true,
@@ -31,6 +31,7 @@
           {
             "id": "kimi-k2-5-260127",
             "name": "Kimi K2.5",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -42,12 +43,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "glm-4-7-251222",
             "name": "GLM 4.7",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -59,12 +60,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 204800,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "deepseek-v3-2-251201",
             "name": "DeepSeek 3.2",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -76,12 +77,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 131072,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "deepseek-r1-250528",
             "name": "DeepSeek R1",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -93,12 +94,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 131072,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-1-8-251228",
             "name": "豆包 1.8",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -110,12 +111,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-2-0-pro-260215",
             "name": "豆包 2.0 Pro",
+            "api": "openai-completions",
             "reasoning": true,
             "input": [
               "text",
@@ -128,12 +129,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-2-0-lite-260215",
             "name": "豆包 2.0 Lite",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -145,12 +146,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-2-0-mini-260215",
             "name": "豆包 2.0 Mini",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -162,12 +163,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-1-6-251015",
             "name": "豆包 1.6",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -179,12 +180,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-1-6-flash-250615",
             "name": "豆包 1.6 Flash",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -196,12 +197,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-1-6-thinking-250715",
             "name": "豆包 1.6 Thinking",
+            "api": "openai-completions",
             "reasoning": true,
             "input": [
               "text"
@@ -213,12 +214,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-1-6-vision-250815",
             "name": "豆包 1.6 Vision",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text",
@@ -231,12 +232,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "doubao-seed-1-6-lite-251015",
             "name": "豆包 1.6 Lite",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -248,12 +249,12 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           },
           {
             "id": "kimi-k2-250905",
             "name": "Kimi K2",
+            "api": "openai-completions",
             "reasoning": false,
             "input": [
               "text"
@@ -265,8 +266,7 @@
               "cacheWrite": 0
             },
             "contextWindow": 262144,
-            "maxTokens": 8192,
-            "api": "openai-completions"
+            "maxTokens": 8192
           }
         ]
       }
@@ -305,7 +305,16 @@
   },
   "commands": {
     "native": "auto",
-    "nativeSkills": "auto"
+    "nativeSkills": "auto",
+    "restart": true,
+    "ownerDisplay": "raw"
+  },
+  "channels": {
+    "feishu": {
+      "enabled": true,
+      "appId": "cli_a92d5aca78fbdbc7",
+      "appSecret": "93I5UoHkgIQZrtbRxdHLEbspFGH0ELmq"
+    }
   },
   "gateway": {
     "port": 5000,
@@ -320,7 +329,7 @@
     },
     "auth": {
       "mode": "token",
-      "token": "341a1ece288a272ee65199ab5cbce9e6c062bff4223b2151"
+      "token": "65ba65df-0ac3-49d5-8f96-63c4b2528c0a"
     },
     "trustedProxies": [
       "::1",
@@ -350,16 +359,13 @@
       "apple-reminders": {
         "enabled": false
       },
+      "bear-notes": {
+        "enabled": false
+      },
       "bird": {
         "enabled": false
       },
       "blogwatcher": {
-        "enabled": false
-      },
-      "things-mac": {
-        "enabled": false
-      },
-      "bear-notes": {
         "enabled": false
       },
       "blucli": {
@@ -368,10 +374,10 @@
       "bluebubbles": {
         "enabled": false
       },
-      "gog": {
+      "camsnap": {
         "enabled": false
       },
-      "camsnap": {
+      "clawhub": {
         "enabled": false
       },
       "eightctl": {
@@ -380,16 +386,16 @@
       "gemini": {
         "enabled": false
       },
-      "clawhub": {
-        "enabled": false
-      },
       "gifgrep": {
         "enabled": false
       },
-      "local-places": {
+      "gog": {
         "enabled": false
       },
       "goplaces": {
+        "enabled": false
+      },
+      "local-places": {
         "enabled": false
       },
       "nano-banana-pro": {
@@ -401,10 +407,10 @@
       "notion": {
         "enabled": false
       },
-      "openai-image-gen": {
+      "obsidian": {
         "enabled": false
       },
-      "obsidian": {
+      "openai-image-gen": {
         "enabled": false
       },
       "openai-whisper": {
@@ -413,19 +419,22 @@
       "openai-whisper-api": {
         "enabled": false
       },
-      "wacli": {
+      "slack": {
         "enabled": false
       },
-      "spotify-player": {
+      "songsee": {
         "enabled": false
       },
       "sonoscli": {
         "enabled": false
       },
-      "slack": {
+      "spotify-player": {
         "enabled": false
       },
-      "songsee": {
+      "things-mac": {
+        "enabled": false
+      },
+      "wacli": {
         "enabled": false
       }
     }
