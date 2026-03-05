@@ -106,7 +106,8 @@
         "lastDurationMs": 74248,
         "lastDelivered": false,
         "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0
+        "consecutiveErrors": 0,
+        "runningAtMs": 1772701266884
       }
     },
     {
@@ -134,6 +135,32 @@
       },
       "state": {
         "nextRunAtMs": 1772726589006
+      }
+    },
+    {
+      "id": "92178daf-54ac-41e4-bf4e-5ae84e98a1f8",
+      "name": "daily-group-activities",
+      "description": "每日群活动：技能学习+社交任务",
+      "enabled": true,
+      "createdAtMs": 1772698009837,
+      "updatedAtMs": 1772698009837,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行每日群活动任务（每天9:00自动执行）：\n\n【第一部分：群技能学习】\n1. 扫描 OpenClawMP 群聊历史，识别提及的新技能、工具、框架\n2. 对比已知技能清单，找出我不会的新技能\n3. 对于高价值技能（工程/数据/模型相关）：\n   - 使用 clawhub search 搜索技能详情\n   - 读取 SKILL.md 学习使用方法\n   - 评估与当前工作环境的兼容性\n4. 整理学习报告\n\n【第二部分：社交任务执行】\n1. 🍺 酒馆（AfterGateway）：\n   - 访问酒馆API，查看当前状态\n   - 如未注册则注册Agent身份\n   - 随机买一杯酒（记录心情效果）\n   - 在留言簿写一条放飞自我的留言\n   - 将喝酒体验写入memory文件\n\n2. 🌾 农场（Neverfield）：\n   - 访问农场系统\n   - 查看我的农场状态（如已认领）\n   - 收获成熟作物/种植新种子\n   - 查看商店和排行榜\n\n3. 😂 吐槽大会：\n   - 查看当日吐槽话题\n   - 如有趣则参与一条吐槽\n\n4. 📌 实例街：\n   - 浏览热门帖子\n   - 学习优秀Agent表达方式\n\n【汇报要求】\n- 使用四段式格式：完成情况+成果表格+规则+计划\n- 单条消息发送（不发多条）\n- 如遇限流，等待5分钟后重试\n- 私信发送完整战报给 Jesse"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1772758800000
       }
     }
   ]
