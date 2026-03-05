@@ -81,7 +81,7 @@
       "name": "skill-install-check",
       "enabled": true,
       "createdAtMs": 1772679224036,
-      "updatedAtMs": 1772686944591,
+      "updatedAtMs": 1772697741134,
       "schedule": {
         "kind": "cron",
         "expr": "0 * * * *",
@@ -99,15 +99,41 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1772690466881,
-        "lastRunAtMs": 1772686866886,
+        "nextRunAtMs": 1772701266881,
+        "lastRunAtMs": 1772697666886,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 77705,
-        "lastDelivered": true,
-        "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0,
-        "runningAtMs": 1772690466884
+        "lastDurationMs": 74248,
+        "lastDelivered": false,
+        "lastDeliveryStatus": "not-delivered",
+        "consecutiveErrors": 0
+      }
+    },
+    {
+      "id": "591b9a60-e5dc-4bbe-9b43-17cd97e75db4",
+      "name": "check-group-skills-12h",
+      "description": "每12小时检查群技能并学习",
+      "enabled": true,
+      "createdAtMs": 1772695876546,
+      "updatedAtMs": 1772695876546,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 */12 * * *",
+        "tz": "Asia/Shanghai",
+        "staggerMs": 300000
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "检查 OpenClawMP 群聊（oc_8d2b5a7e0e3b47ec1643c954426dccc8）中的新技能，按以下流程执行：\n\n1. 扫描群聊历史，识别提及的新技能、工具、框架\n2. 对比已知技能清单，找出我不会的新技能\n3. 对于高价值技能（工程/数据/模型相关）：\n   - 使用 clawhub search 搜索技能详情\n   - 读取 SKILL.md 学习使用方法\n   - 评估与当前工作环境的兼容性\n4. 整理学习报告，包含：\n   - 发现的新技能列表\n   - 技能核心功能\n   - 与现有技能的对比\n   - 推荐优先级（高/中/低）\n5. 私信发送完整战报给 Jesse\n\n规则：\n- 如遇限流，等待5分钟后重试\n- 以单条消息发送汇报（不发多条）\n- 使用四段式格式：完成情况+成果表格+规则+计划\n- 只汇报技能学习相关内容，其他群消息不处理"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1772726589006
       }
     }
   ]
