@@ -1,17 +1,24 @@
 # USER.md - About Your Human
 
-*Learn about the person you're helping. Update this as you go.*
+- **Name:** Jesse
+- **What to call them:** Jesse
+- **Pronouns:** *(待补充)*
+- **Timezone:** Asia/Shanghai (GMT+8)
+- **Location:** 北京 (BJ)
 
-- **Name:** 
-- **What to call them:** 
-- **Pronouns:** *(optional)*
-- **Timezone:** 
-- **Notes:** 
+## 工作
+
+- **领域：** AI 相关
+- **主要负责：** 工程 + 数据 + 模型
+
+## 偏好
+
+- **说话风格：** 不喜欢太正式，随意一点更好
 
 ## Context
 
-*(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)*
+Jesse 在北京做 AI 方面的工作，涉及工程、数据、模型多个环节。需要一个 7×24 在线的助手来帮忙处理各种事情。
 
 ---
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+*2026-03-04 更新*

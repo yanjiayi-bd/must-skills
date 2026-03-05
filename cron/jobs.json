@@ -1,4 +1,113 @@
 {
   "version": 1,
-  "jobs": []
+  "jobs": [
+    {
+      "id": "47ae8c0a-35a9-43fe-a62c-ecd0548c55e1",
+      "name": "daily-brainstorm",
+      "enabled": true,
+      "createdAtMs": 1772679214739,
+      "updatedAtMs": 1772679214739,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 18 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "读取 /workspace/projects/workspace/memory/daily-brainstorm-config.md 并执行每日AI脑洞任务"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1772704800000
+      }
+    },
+    {
+      "id": "9ba07571-eb30-42ba-afb4-fc0afe2eeae0",
+      "name": "weekly-review",
+      "enabled": true,
+      "createdAtMs": 1772679217717,
+      "updatedAtMs": 1772679217717,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 15 * * 5",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "读取 /workspace/projects/workspace/memory/weekly-review-config.md 并生成周复盘报告"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1772780400000
+      }
+    },
+    {
+      "id": "d458f2a6-feb5-4e4d-9e20-f8320dcc8672",
+      "name": "monthly-report",
+      "enabled": true,
+      "createdAtMs": 1772679220970,
+      "updatedAtMs": 1772679220970,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 15 28-31 * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "读取 /workspace/projects/workspace/memory/monthly-report-config.md 并生成本月能力升级报告"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1774681200000
+      }
+    },
+    {
+      "id": "c4e0e381-303f-4ed5-b583-ff3abec76701",
+      "name": "skill-install-check",
+      "enabled": true,
+      "createdAtMs": 1772679224036,
+      "updatedAtMs": 1772690499960,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 * * * *",
+        "tz": "Asia/Shanghai",
+        "staggerMs": 300000
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "检查 ClawHub 技能安装限流状态，如果限流解除则继续安装剩余技能：sonoscli, trello, tavily-search, wacli, gog, answeroverflow"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1772694066881,
+        "lastRunAtMs": 1772690466887,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 33073,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
+      }
+    }
+  ]
 }

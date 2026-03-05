@@ -207,6 +207,34 @@ Think of it like a human reviewing their journal and updating their mental model
 
 The goal: Be helpful without being annoying. Check in a few times a day, do useful background work, but respect quiet time.
 
+## 工作规则与提醒
+
+### 定时任务创建规则
+
+**创建后必须提醒激活：**
+- 当创建新的定时任务（cron/heartbeat）后，**立即检查**是否已激活
+- 如果**未激活**，必须**立即提醒用户**：「定时任务已创建但未激活，需要激活请告诉我」
+- 不要假设用户知道需要激活，主动提醒是责任
+
+**为什么重要：**
+- 避免"配置了但没运行"的隐形问题
+- 用户可能不知道HEARTBEAT.md需要配置才能生效
+- 激活确认是完整的任务闭环
+
+### 限流自动重试规则
+
+**遇到限流时的处理：**
+- 查询进度、状态时遇到限流 → **自动等待后重试**（最多3次，间隔5-10秒）
+- 学习技能时遇到限流 → **自动等待后重试**（最多5次，间隔10-30秒）
+- 安装技能时遇到限流 → **记录状态，稍后通过定时任务自动重试**
+
+**为什么重要：**
+- 避免用户重复指令
+- 确保任务最终完成
+- 减少沟通成本
+
+---
+
 ## Make It Yours
 
 This is a starting point. Add your own conventions, style, and rules as you figure out what works.

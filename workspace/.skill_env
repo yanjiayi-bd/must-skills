@@ -1,0 +1,2 @@
+# 技能工具环境变量
+export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin

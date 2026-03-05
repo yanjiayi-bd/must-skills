@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "skills": {
+    "summarize": {
+      "version": "1.0.0",
+      "installedAt": 1772613002208
+    },
+    "slack": {
+      "version": "1.0.0",
+      "installedAt": 1772613137175
+    },
+    "caldav-calendar": {
+      "version": "1.0.1",
+      "installedAt": 1772613187249
+    },
+    "github": {
+      "version": "1.0.0",
+      "installedAt": 1772614393744
+    },
+    "sonoscli": {
+      "version": "1.0.0",
+      "installedAt": 1772679728703
+    },
+    "trello": {
+      "version": "1.0.0",
+      "installedAt": 1772680654312
+    },
+    "openclaw-tavily-search": {
+      "version": "0.1.0",
+      "installedAt": 1772680656574
+    },
+    "gog": {
+      "version": "1.0.0",
+      "installedAt": 1772680658695
+    },
+    "answeroverflow": {
+      "version": "1.0.2",
+      "installedAt": 1772680662220
+    },
+    "mh-wacli": {
+      "version": "1.0.0",
+      "installedAt": 1772680664712
+    }
+  }
+}
