@@ -1,0 +1,12 @@
+chunking:
+  overlap: 50
+  size: 512
+embedding:
+  dimensions: 1536
+  model: text-embedding-3-small
+storage:
+  chroma_path: ./embeddings/chroma
+  collection_name: knowledge_base
+watch_paths:
+- ./documents
+- ../memory

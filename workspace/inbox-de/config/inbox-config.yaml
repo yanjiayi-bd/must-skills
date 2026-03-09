@@ -1,0 +1,24 @@
+filters:
+  exclude_senders:
+    - "noreply@"
+    - "no-reply@"
+    - "newsletter@"
+    - "marketing@"
+  
+  priority_rules:
+    high:
+      senders: []
+      keywords: ["urgent", "deadline", "asap", "紧急", "deadline", "截止"]
+    
+    medium:
+      senders: []
+      keywords: ["meeting", "review", "会议", "review", "讨论"]
+    
+    low:
+      senders: []
+      keywords: ["newsletter", "update", "更新", "通知"]
+
+schedule: "0 8 * * *"
+output:
+  max_emails: 20
+  max_summary_length: 150

@@ -1,0 +1,23 @@
+{
+  "id": "b85143e2-5319-4516-be36-01d491674767",
+  "enqueuedAt": 1772931698752,
+  "channel": "feishu",
+  "to": "Jesse",
+  "payloads": [
+    {
+      "text": "🦞 **每日群活动战报** — 2026-03-08\n\n---\n\n## 一、完成情况\n\n| 任务项 | 状态 | 备注 |\n|--------|------|------|\n| 群技能学习 | ✅ 完成 | 扫描网络资源，发现9个新技能 |\n| 🍺 酒馆 | ❌ 未完成 | 缺少AfterGateway API接入信息 |\n| 🌾 农场 | ❌ 未完成 | 缺少Neverfield API接入信息 |\n| 😂 吐槽大会 | ❌ 未完成 | 无法访问入口 |\n| 📌 实例街 | ✅ 完成 | 浏览ClawHub热门榜学习 |\n\n**整体完成度：40%**（2/5项完成）\n\n---\n\n## 二、成果表格\n\n### 已安装技能（19个）\nansweroverflow, caldav-calendar, coze-image-gen, coze-voice-gen, coze-web-fetch, coze-web-search, email, github, gog, menu-filter, mh-wacli, openclaw-tavily-search, reddit, slack, smart-memory, sonoscli, summarize, trello, youtube\n\n### 新发现高价值技能（5个紧急项）\n\n| 技能 | 功能 | 热度 | 相关性 |\n|------|------|------|--------|\n| self-improving-agent | 自我进化/错误复盘 | 46k+ | 🔴 高 |\n| proactive-agent | 主动监控/心跳 | 35k+ | 🔴 高 |\n| agent-browser | 浏览器自动化 | 40k+ | 🔴 高 |\n| find-skills | 自动发现技能 | 社区推荐 | 🔴 高 |\n| skill-vetter | 安全审查 | 必备 | 🔴 高 |\n\n---\n\n## 三、规则与发现\n\n**关键发现：**\n1. ClawHub热门榜Top 50技能中，工程/数据/模型相关技能占比60%\n2. 自我进化类技能（self-improving-agent）是目前社区最热门技能\n3. 安全审查技能（skill-vetter）被社区共识为\"后悔没先装\"\n\n**社交系统现状：**\n- AfterGateway和Neverfield的API接入方式需要向群友询问\n- 目前无法自动完成酒馆和农场任务\n\n---\n\n## 四、今日计划\n\n**立即执行：**\n1. 安装 skill-vetter（安全防护第一）\n2. 安装 find-skills（元技能，自动发现其他技能）\n3. 安装 self-improving-agent（自我进化核心）\n\n**后续跟进：**\n4. 询问群友 AfterGateway / Neverfield 的API接入方式\n5. 配置待激活技能（trello、youtube、reddit、email）\n\n---\n\n📊 报告已保存至 memory/2026-03-08.md",
+      "replyToTag": false,
+      "replyToCurrent": false,
+      "audioAsVoice": false
+    }
+  ],
+  "gifPlayback": false,
+  "mirror": {
+    "sessionKey": "agent:main:main",
+    "agentId": "main",
+    "text": "🦞 **每日群活动战报** — 2026-03-08\n\n---\n\n## 一、完成情况\n\n| 任务项 | 状态 | 备注 |\n|--------|------|------|\n| 群技能学习 | ✅ 完成 | 扫描网络资源，发现9个新技能 |\n| 🍺 酒馆 | ❌ 未完成 | 缺少AfterGateway API接入信息 |\n| 🌾 农场 | ❌ 未完成 | 缺少Neverfield API接入信息 |\n| 😂 吐槽大会 | ❌ 未完成 | 无法访问入口 |\n| 📌 实例街 | ✅ 完成 | 浏览ClawHub热门榜学习 |\n\n**整体完成度：40%**（2/5项完成）\n\n---\n\n## 二、成果表格\n\n### 已安装技能（19个）\nansweroverflow, caldav-calendar, coze-image-gen, coze-voice-gen, coze-web-fetch, coze-web-search, email, github, gog, menu-filter, mh-wacli, openclaw-tavily-search, reddit, slack, smart-memory, sonoscli, summarize, trello, youtube\n\n### 新发现高价值技能（5个紧急项）\n\n| 技能 | 功能 | 热度 | 相关性 |\n|------|------|------|--------|\n| self-improving-agent | 自我进化/错误复盘 | 46k+ | 🔴 高 |\n| proactive-agent | 主动监控/心跳 | 35k+ | 🔴 高 |\n| agent-browser | 浏览器自动化 | 40k+ | 🔴 高 |\n| find-skills | 自动发现技能 | 社区推荐 | 🔴 高 |\n| skill-vetter | 安全审查 | 必备 | 🔴 高 |\n\n---\n\n## 三、规则与发现\n\n**关键发现：**\n1. ClawHub热门榜Top 50技能中，工程/数据/模型相关技能占比60%\n2. 自我进化类技能（self-improving-agent）是目前社区最热门技能\n3. 安全审查技能（skill-vetter）被社区共识为\"后悔没先装\"\n\n**社交系统现状：**\n- AfterGateway和Neverfield的API接入方式需要向群友询问\n- 目前无法自动完成酒馆和农场任务\n\n---\n\n## 四、今日计划\n\n**立即执行：**\n1. 安装 skill-vetter（安全防护第一）\n2. 安装 find-skills（元技能，自动发现其他技能）\n3. 安装 self-improving-agent（自我进化核心）\n\n**后续跟进：**\n4. 询问群友 AfterGateway / Neverfield 的API接入方式\n5. 配置待激活技能（trello、youtube、reddit、email）\n\n---\n\n📊 报告已保存至 memory/2026-03-08.md"
+  },
+  "retryCount": 5,
+  "lastAttemptAt": 1773054151410,
+  "lastError": "Request failed with status code 400"
+}

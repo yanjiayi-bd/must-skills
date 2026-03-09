@@ -1,0 +1,12 @@
+{
+  "install_status": {
+    "sonoscli": "installed",
+    "trello": "installed", 
+    "tavily-search": "installed (as openclaw-tavily-search)",
+    "wacli": "installed (as mh-wacli)",
+    "gog": "installed",
+    "answeroverflow": "installed"
+  },
+  "last_checked": "2026-03-06T05:01:00+08:00",
+  "status": "complete"
+}

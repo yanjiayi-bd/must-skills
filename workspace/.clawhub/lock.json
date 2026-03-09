@@ -19,7 +19,7 @@
     },
     "sonoscli": {
       "version": "1.0.0",
-      "installedAt": 1772679728703
+      "installedAt": 1772744535799
     },
     "trello": {
       "version": "1.0.0",
@@ -31,15 +31,19 @@
     },
     "gog": {
       "version": "1.0.0",
-      "installedAt": 1772680658695
+      "installedAt": 1772719330040
     },
     "answeroverflow": {
       "version": "1.0.2",
-      "installedAt": 1772680662220
+      "installedAt": 1772802135246
     },
     "mh-wacli": {
       "version": "1.0.0",
       "installedAt": 1772680664712
+    },
+    "tavily-search": {
+      "version": "1.0.0",
+      "installedAt": 1773018252967
     }
   }
 }

@@ -390,7 +390,7 @@
         "enabled": false
       },
       "gog": {
-        "enabled": false
+        "enabled": true
       },
       "goplaces": {
         "enabled": false
@@ -426,7 +426,7 @@
         "enabled": false
       },
       "sonoscli": {
-        "enabled": false
+        "enabled": true
       },
       "spotify-player": {
         "enabled": false
@@ -435,7 +435,7 @@
         "enabled": false
       },
       "wacli": {
-        "enabled": false
+        "enabled": true
       }
     }
   },

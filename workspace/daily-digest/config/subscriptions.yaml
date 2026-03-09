@@ -1,0 +1,20 @@
+youtube:
+  - channel: "@OpenAI"
+    name: "OpenAI"
+    max_items: 3
+  - channel: "@GoogleDeepMind"
+    name: "DeepMind"
+    max_items: 3
+
+reddit:
+  - subreddit: "r/MachineLearning"
+    name: "MachineLearning"
+    max_items: 5
+  - subreddit: "r/OpenClaw"
+    name: "OpenClaw"
+    max_items: 5
+
+schedule: "0 9 * * *"
+output:
+  format: markdown
+  max_summary_length: 150

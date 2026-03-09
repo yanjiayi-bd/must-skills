@@ -1,0 +1,80 @@
+project: OpenClaw Skill Development
+version: '1.0'
+updated: '2026-03-06T15:05:52.429769'
+phases:
+- id: research
+  name: Research & Design
+  status: completed
+  agent: agent-researcher
+  started_at: '2026-03-01T09:00:00Z'
+  completed_at: '2026-03-02T18:00:00Z'
+  deliverables:
+  - Technical specification
+  - Architecture diagram
+- id: mvp
+  name: MVP Implementation
+  status: completed
+  agent: agent-coder
+  started_at: '2026-03-03T09:00:00Z'
+  depends_on:
+  - research
+  blockers: []
+  completed_at: '2026-03-06T15:05:52.427474'
+- id: test
+  name: Testing & QA
+  status: pending
+  agent: agent-tester
+  depends_on:
+  - mvp
+  blockers:
+  - blocked_by: mvp
+    reason: Waiting for MVP code completion
+    since: '2026-03-03T09:00:00Z'
+- id: docs
+  name: Documentation
+  status: pending
+  agent: agent-writer
+  depends_on:
+  - mvp
+  blockers:
+  - blocked_by: mvp
+    reason: Waiting for implementation to stabilize
+    since: '2026-03-03T09:00:00Z'
+agents:
+  agent-researcher:
+    name: Research Agent
+    status: idle
+    current_task: null
+    capabilities:
+    - research
+    - design
+    - documentation
+  agent-coder:
+    name: Coder Agent
+    status: idle
+    current_task: null
+    capabilities:
+    - coding
+    - debugging
+    - testing
+  agent-tester:
+    name: Tester Agent
+    status: blocked
+    blocked_by: agent-coder
+    current_task: null
+    capabilities:
+    - testing
+    - qa
+    - review
+  agent-writer:
+    name: Writer Agent
+    status: blocked
+    blocked_by: agent-coder
+    current_task: null
+    capabilities:
+    - writing
+    - documentation
+settings:
+  auto_assign: true
+  escalation_hours: 24
+  notify_on_block: true

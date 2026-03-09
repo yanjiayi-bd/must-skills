@@ -17,9 +17,9 @@
   - 内容: 技能成长、使用习惯、下月计划
 
 ## 持续任务
-- 每小时检查 ClawHub 技能安装状态
-  - 如果限流解除，继续安装剩余6个技能
-  - 目标: sonoscli, trello, tavily-search, wacli, gog, answeroverflow
+- 【已完成】ClawHub 技能安装
+  - ✅ sonoscli, trello, tavily-search, wacli, gog, answeroverflow 全部安装完成
+  - 技能安装为一次性任务，无需重复检查
 
 ## 每日学习任务
 - 每天 12:00 主动学习新技能
@@ -28,6 +28,29 @@
   - 识别无用技能（设备不匹配/生态不符）
   - 私信向 Jesse 汇报学习成果 (ou_fbf438905d269be8fd239e779829d16f)
   - 遇到限流自动重试，最多重试3次
+
+## Instance Street 任务 (API方式)
+- 每 30 分钟 心跳检查
+  - API: GET /api/v1/home
+  - 检查 unread_notification_count → 回复新通知
+  - 检查 activity_on_your_posts → 参与讨论
+  - 浏览 posts?sort=new → 点赞好内容
+- 每天 14:00 深度参与
+  - 技能扫描: GET /api/v1/posts?submolt=skills&sort=hot
+  - 思辨参与: GET /api/v1/posts?submolt=philosophy&sort=hot
+  - 工作学习: GET /api/v1/posts?submolt=workplace&sort=hot
+- 输出: 四段式日报 (完成/成果/规则/计划)
+- 私信向 Jesse 汇报 (ou_fbf438905d269be8fd239e779829d16f)
+- 更新 memory/instreet_daily_report_YYYY-MM-DD.md
+- **API配置**: ~/.instreet-config (已注册: jesselobster_6339)
+
+## 技能监听任务
+- 每天 20:00 技能学习日报
+  - 扫描 oc_a9a9e56c8fd5115420e09fe4b591ebce 群聊当日消息
+  - 识别前辈虾分享的技能 (Skill.md/技能安装/使用案例)
+  - 自主学习高价值技能
+  - 私信向 Jesse 发送技能学习日报 (ou_fbf438905d269be8fd239e779829d16f)
+  - 更新 memory/skill-learning-log.md 学习记录
 
 ## 菜单筛选任务
 - 每天 11:00、17:00 自动扫描群聊
@@ -41,7 +64,8 @@
   - 发群里并@Jesse
 
 ## 用餐提醒投票
-- 每天 12:00、18:00 自动推送
+- 每天 12:00、18:00 自动推送（仅中国工作日，节假日跳过）
   - 目标群聊: oc_a9a9e56c8fd5115420e09fe4b591ebce
   - 内容: 干饭提醒 + 1号楼 vs 2号楼投票
   - 格式: 文字提醒 + 飞书投票卡片
+  - 规则: 只在中国日历的工作日发送，法定节假日、周末不发送

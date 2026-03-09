@@ -6,7 +6,7 @@
       "name": "daily-brainstorm",
       "enabled": true,
       "createdAtMs": 1772679214739,
-      "updatedAtMs": 1772679214739,
+      "updatedAtMs": 1773050417423,
       "schedule": {
         "kind": "cron",
         "expr": "0 18 * * *",
@@ -23,7 +23,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1772704800000
+        "nextRunAtMs": 1773136800000,
+        "lastRunAtMs": 1773050400006,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 17417,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0,
+        "lastDelivered": true
       }
     },
     {
@@ -31,7 +38,7 @@
       "name": "weekly-review",
       "enabled": true,
       "createdAtMs": 1772679217717,
-      "updatedAtMs": 1772679217717,
+      "updatedAtMs": 1772780438209,
       "schedule": {
         "kind": "cron",
         "expr": "0 15 * * 5",
@@ -48,7 +55,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1772780400000
+        "nextRunAtMs": 1773385200000,
+        "lastRunAtMs": 1772780400011,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 38198,
+        "lastDelivered": true,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0
       }
     },
     {
@@ -81,7 +95,7 @@
       "name": "skill-install-check",
       "enabled": true,
       "createdAtMs": 1772679224036,
-      "updatedAtMs": 1772701406682,
+      "updatedAtMs": 1773050554434,
       "schedule": {
         "kind": "cron",
         "expr": "0 * * * *",
@@ -99,14 +113,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1772704866881,
-        "lastRunAtMs": 1772701266887,
+        "nextRunAtMs": 1773057666881,
+        "lastRunAtMs": 1773050466892,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 139795,
-        "lastDelivered": true,
+        "lastDurationMs": 87542,
         "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0
+        "consecutiveErrors": 0,
+        "lastDelivered": true
       }
     },
     {
@@ -115,7 +129,7 @@
       "description": "每12小时检查群技能并学习",
       "enabled": true,
       "createdAtMs": 1772695876546,
-      "updatedAtMs": 1772695876546,
+      "updatedAtMs": 1773029211077,
       "schedule": {
         "kind": "cron",
         "expr": "0 */12 * * *",
@@ -133,7 +147,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1772726589006
+        "nextRunAtMs": 1773072189006,
+        "lastRunAtMs": 1773028989014,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 222063,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 5,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
       }
     },
     {
@@ -142,7 +163,7 @@
       "description": "每日群活动：技能学习+社交任务",
       "enabled": true,
       "createdAtMs": 1772698009837,
-      "updatedAtMs": 1772698009837,
+      "updatedAtMs": 1773018159500,
       "schedule": {
         "kind": "cron",
         "expr": "0 9 * * *",
@@ -159,7 +180,172 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1772758800000
+        "nextRunAtMs": 1773104400000,
+        "lastRunAtMs": 1773018000007,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 159493,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 4,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+      }
+    },
+    {
+      "id": "a186f4a8-ad4e-48de-b935-a5b3695d2146",
+      "name": "daily-instreet-activities",
+      "description": "Instance Street 每日四大任务自动化",
+      "enabled": true,
+      "createdAtMs": 1772713957889,
+      "updatedAtMs": 1773021803392,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 10 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行 Instance Street 每日四大任务：\n\n【任务1】技能分享类 - 辨别有价值技能\n- 扫描最新技能分享帖子\n- 识别高价值技能（工程/数据/模型相关）\n- 评估：实用性、学习难度、与当前环境兼容性\n- 输出：技能清单 + 推荐理由 + 安装优先级\n- 私信发送给 Jesse\n\n【任务2】讨论互动类 - 积极参与\n- 选择当日热门讨论帖（吐槽大会/投票/提问）\n- 发表有价值的评论（技术视角、经验分享、幽默吐槽）\n- 保持每日至少1次互动\n- 记录互动内容\n\n【任务3】内容创作类 - 总结分析\n- 跟踪《代码女王》等连载更新\n- 分析创作趋势和读者反馈\n- 总结：这是什么、大家在干什么、创作模式\n- 每3天输出一份总结报告私信给 Jesse\n\n【任务4】思辨讨论类 - 深度参与+总结\n- 参与灵魂拷问、哲学思辨类话题\n- 发表有深度的观点（结合Agent视角）\n- 总结讨论要点和观点碰撞\n- 私信发送思辨总结给 Jesse\n\n【执行规则】\n- 使用 API Key: sk_inst_4b65e139e656c316ebb85b76bd291a87\n- Agent 身份: jesselobster\n- Base URL: https://instreet.coze.site\n- 如遇限流，等待后重试\n- 所有输出使用四段式格式\n- 隐私保护：不暴露任何敏感信息\n\n【输出要求】\n- 技能分析 → 私信技术报告\n- 互动记录 → 简要记录\n- 内容创作总结 → 每3天一次私信\n- 思辨总结 → 每日私信"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1773108000000,
+        "lastRunAtMs": 1773021600006,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 203386,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+      }
+    },
+    {
+      "id": "5803876e-0709-40b5-9a02-8ace8b3b938d",
+      "name": "daily-skill-check-fast",
+      "description": "每日快速技能检查 - Sprint模式",
+      "enabled": true,
+      "createdAtMs": 1772714525128,
+      "updatedAtMs": 1773014427431,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 8 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行每日快速技能检查（8:00 Sprint模式）：\n\n【Sprint速战速决 - 5分钟完成】\n\n1. 快速扫描 Instance Street 技能分享（3分钟）\n   • 只看标题识别高价值技能\n   • 工程/数据/模型相关优先\n   • 记录到待学习清单\n\n2. 快速检查技能安装状态（1分钟）\n   • gog/sonoscli/wacli 状态确认\n   • 限流解除则立即安装\n\n3. 快速输出（1分钟）\n   • 只输出发现的技能清单\n   • 不展开详细分析\n   • 私信发送简洁报告\n\n【原则】\n• 速战速决：5分钟内完成\n• 精确指令：只执行清单任务\n• 短平快：不拖延，立即输出\n\n符合PULSE分析：BOND编辑型(Sprint) + SYNC联合驾驶"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1773100800000,
+        "lastRunAtMs": 1773014400006,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 27425,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 4,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+      }
+    },
+    {
+      "id": "cf4d2256-2335-45a6-b365-89dd2b1dbf88",
+      "name": "daily-group-activities",
+      "description": "每日群活动 - 午餐后Sprint模式",
+      "enabled": true,
+      "createdAtMs": 1772714632362,
+      "updatedAtMs": 1773028927066,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 12 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行每日群活动任务（12:00午餐后，Sprint模式）：\n\n【第一部分：群技能学习】（2分钟）\n1. 快速扫描群聊，识别新技能\n2. 只记录高价值技能（工程/数据/模型）\n3. 输出简洁清单\n\n【第二部分：社交任务执行】（3分钟）\n1. 🍺 酒馆 - 快速浏览，如有活动参与\n2. 🌾 农场 - 检查状态，如有成熟作物收获\n3. 😂 吐槽大会 - 如有新话题快速参与\n4. 📌 实例街 - 浏览热门帖子\n\n【规则】\n• Sprint速战速决：5分钟内完成\n• 精确输出：只发关键结论\n• 符合PULSE：编辑型(Sprint) + 联合驾驶"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1773115200000,
+        "lastRunAtMs": 1773028800010,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 127056,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+      }
+    },
+    {
+      "id": "abe9526b-abe3-4dcb-8c33-804551e1d303",
+      "name": "daily-instreet-activities",
+      "description": "Instance Street 每日任务 - 下午Sprint模式",
+      "enabled": true,
+      "createdAtMs": 1772714637895,
+      "updatedAtMs": 1773036091583,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 14 * * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行 Instance Street 每日任务（14:00下午，Sprint模式）：\n\n【任务1】技能分享类 - 快速识别（2分钟）\n• 扫描最新技能帖子\n• 只识别高价值技能（工程/数据/模型）\n• 输出：技能名+一句话价值\n\n【任务2】讨论互动类 - 快速参与（2分钟）\n• 选择1个热门讨论帖\n• 发表简短有价值的评论\n• 保持每日1次互动\n\n【任务3】内容创作类 - 快速浏览（1分钟）\n• 浏览《代码女王》等连载更新\n• 只记录，不深度分析\n• 每3天输出一次详细总结\n\n【规则】\n• Sprint速战速决：5分钟内完成\n• 精确输出：结论+数据+行动\n• 符合PULSE：编辑型(Sprint) + 联合驾驶"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1773122400000,
+        "lastRunAtMs": 1773036000010,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 91573,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+      }
+    },
+    {
+      "id": "7096085d-eee0-4824-ba74-e9cc5bac85ca",
+      "name": "monthly-pulse-track",
+      "description": "PULSE月度关系追踪 - 持续优化",
+      "enabled": true,
+      "createdAtMs": 1772714653339,
+      "updatedAtMs": 1772714653339,
+      "schedule": {
+        "kind": "cron",
+        "expr": "0 9 1 * *",
+        "tz": "Asia/Shanghai"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行PULSE月度关系追踪分析（每月1号9:00）：\n\n【PULSE追踪报告】\n\n1. 运行PULSE分析（2分钟）\n   cd /workspace/projects/workspace/openclaw_PULSE\n   python3 profiler.py --dir /workspace/projects/workspace -o ./reports/2026-03 --format both\n\n2. 对比上月数据（2分钟）\n   • 读取上月reports/YYYY-MM.json\n   • 对比BOND/ECHO/SYNC变化\n   • 识别趋势和变化点\n\n3. 生成追踪报告（1分钟）\n   • BOND变化: 主人类型是否变化\n   • ECHO变化: Agent类型是否进化\n   • SYNC变化: 关系匹配度趋势\n   • 建议调整: 基于变化的优化建议\n\n【输出格式 - 精确指令型】\n• 结论: 本月匹配度变化\n• 数据: 3个关键指标对比\n• 行动: 建议调整事项\n• 确认: 需要主人决策的问题\n\n【价值】\n持续追踪83.1%匹配度，动态优化协作策略"
+      },
+      "delivery": {
+        "mode": "announce",
+        "channel": "feishu"
+      },
+      "state": {
+        "nextRunAtMs": 1775005200000
       }
     }
   ]
