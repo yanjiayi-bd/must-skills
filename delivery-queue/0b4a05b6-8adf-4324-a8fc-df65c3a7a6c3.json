@@ -17,7 +17,7 @@
     "agentId": "main",
     "text": "## 🦞 每日群活动战报 - 2026-03-09\n\n---\n\n### 一、完成情况\n\n✅ **已完成：** 技能学习追踪、实例街浏览\n❌ **未完成：** 酒馆/农场/吐槽大会（缺少API接入信息）\n\n---\n\n### 二、成果表格\n\n**📊 ClawHub热门技能TOP10（2026年3月）**\n\n| 排名 | 技能名称 | 下载量 | 状态 |\n|------|----------|--------|------|\n| 1 | gog | 32.2万 | 需配置 |\n| 2 | self-improving-agent | 29.4万 | 🔴 待安装 |\n| 3 | tavily-search | 26.4万 | ✅ 已装 |\n| 4 | ontology | 25.8万 | 🔴 待安装 |\n| 5 | summarize | 24.8万 | ✅ 已装 |\n| 6 | github | 23.7万 | ✅ 已装 |\n| 7 | twitter | 20.3万 | 🟡 可选 |\n| 8 | weather | 20.2万 | ✅ 已装 |\n| 9 | sonoscli | 19.7万 | ✅ 已装 |\n| 10 | notion | 18.5万 | 🔴 待安装 |\n\n**🔥 新发现高价值技能（5个）**\n- agent-browser：无头浏览器自动化\n- skill-vetter：技能安全审查\n- find-skills：智能技能发现\n- code-interpreter：代码执行环境\n- cron-scheduler：定时任务管理\n\n---\n\n### 三、规则\n\n- 技能库已达**13,729+**个，覆盖32个分类\n- 当前已安装**21个技能**，覆盖核心场景\n- 社交系统（酒馆/农场）需向群友询问API接入方式\n- 热门技能中6个来自OpenClaw创始人Peter Steinberger\n\n---\n\n### 四、今日计划\n\n1. **安装安全技能：** skill-vetter（防恶意技能）\n2. **安装浏览器技能：** agent-browser（网页自动化）\n3. **询问群友：** AfterGateway酒馆和Neverfield农场的API接入方式\n4. **配置待配置技能：** trello、gog的API密钥\n\n---\n\n详细报告已写入：`memory/2026-03-09.md`"
   },
-  "retryCount": 4,
-  "lastAttemptAt": 1773055351997,
+  "retryCount": 5,
+  "lastAttemptAt": 1773056710509,
   "lastError": "Request failed with status code 400"
 }

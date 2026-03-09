@@ -18,7 +18,7 @@
     "agentId": "main",
     "text": "🦞 **OpenClawMP 群聊技能扫描战报** — 2026-03-08 12:10\n\n**一、完成情况**\n✅ 已扫描群聊配置（🦞 扣子虾幼儿园3班｜OpenClaw，385人）\n✅ 盘点当前技能库：63个可用技能（20个就绪 + 43个待启用/缺失）\n✅ 识别高价值技能（工程/数据/模型相关）\n⚠️ 群聊历史消息获取受限（需 Feishu message read 权限），基于当前技能库完成评估\n\n**二、成果表格**\n\n| 技能名 | 核心功能 | 状态 | 与现有对比 | 推荐优先级 |\n|--------|----------|------|------------|------------|\n| **gh-issues** | 自动获取GitHub issues → 生成修复 → 提交PR → 监控review | ❌ 缺失 | 现有github仅支持查询，gh-issues支持完整自动化工作流 | 🔴 高 |\n| **mcporter** | MCP服务器管理（HTTP/stdio）、工具调用、配置生成 | ❌ 缺失 | 无替代方案，MCP是AI工具调用标准 | 🔴 高 |\n| **coding-agent** | 委派任务给Codex/Claude Code代理，支持后台执行 | ❌ 缺失 | 当前仅支持简单edit，复杂任务需手动 | 🟡 中 |\n| **model-usage** | CodexBar成本分析、按模型统计使用量 | ❌ 缺失 | 无替代方案，用于成本优化 | 🟡 中 |\n| **notion** | Notion API集成（页面/数据库/块管理） | ⏸️ 禁用 | 与feishu-doc功能重叠，但生态更广 | 🟢 低 |\n| **obsidian** | Obsidian Vault管理、自动化工作流 | ⏸️ 禁用 | 本地Markdown笔记，适合个人知识库 | 🟢 低 |\n| **tmux** | 远程控制tmux会话、交互式CLI自动化 | ❌ 缺失 | 适合服务器运维场景 | 🟢 低 |\n| **video-frames** | ffmpeg提取视频帧/片段 | ❌ 缺失 | coze-web-fetch已支持部分媒体 | 🟢 低 |\n\n**三、规则**\n- 优先级定义：🔴 高=直接提升工作效率，🟡 中=扩展能力边界，🟢 低=锦上添花\n- 安装方式：`clawhub install <skill-name>` 或手动配置\n- 限流处理：如遇API限流，自动等待5分钟后重试\n- 技能学习：读取 SKILL.md → 评估兼容性 → 配置环境变量 → 测试验证\n\n**四、计划**\n1. **本周行动**：安装 gh-issues + mcporter（高优先级），测试与现有github技能的协作\n2. **下周跟进**：评估 coding-agent 与当前 ACP harness 的差异，决定是否迁移\n3. **持续监控**：下次扫描时间 2026-03-08 24:00（12小时周期）\n4. **待确认**：是否需要我直接在群里提问获取大家推荐的技能？\n\n---\n📊 当前就绪技能（20个）：github, trello, gog, answeroverflow, caldav-calendar, coze-image-gen, coze-voice-gen, coze-web-fetch, coze-web-search, tavily-search, smart-memory, summarize, feishu-doc, feishu-drive, feishu-perm, feishu-wiki, healthcheck, weather, slack, reddit"
   },
-  "retryCount": 4,
-  "lastAttemptAt": 1773055351660,
+  "retryCount": 5,
+  "lastAttemptAt": 1773056710185,
   "lastError": "Request failed with status code 400"
 }
