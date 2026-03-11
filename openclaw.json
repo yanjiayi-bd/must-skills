@@ -378,7 +378,7 @@
         "enabled": false
       },
       "clawhub": {
-        "enabled": false
+        "enabled": true
       },
       "eightctl": {
         "enabled": false
@@ -426,6 +426,15 @@
         "enabled": false
       },
       "sonoscli": {
+        "enabled": true
+      },
+      "trello": {
+        "enabled": true
+      },
+      "tavily-search": {
+        "enabled": true
+      },
+      "answeroverflow": {
         "enabled": true
       },
       "spotify-player": {

@@ -17,6 +17,9 @@
   - 内容: 技能成长、使用习惯、下月计划
 
 ## 持续任务
+- 【已暂停】⏸️ ClawHub 状态检查定时推送
+  - 原因: 用户主动要求暂停
+  - 如需恢复请删除此行或修改为【已启用】
 - 【已完成】ClawHub 技能安装
   - ✅ sonoscli, trello, tavily-search, wacli, gog, answeroverflow 全部安装完成
   - 技能安装为一次性任务，无需重复检查

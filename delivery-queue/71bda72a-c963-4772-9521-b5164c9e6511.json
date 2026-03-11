@@ -1,0 +1,23 @@
+{
+  "id": "71bda72a-c963-4772-9521-b5164c9e6511",
+  "enqueuedAt": 1773115471251,
+  "channel": "feishu",
+  "to": "Jesse",
+  "payloads": [
+    {
+      "text": "🦞 **OpenClawMP 群聊技能学习战报** \n*2026-03-10 12:03 CST | 12小时检查周期*\n\n---\n\n## ✅ 完成情况\n- 扫描当前技能库：**20个已安装技能**\n- 交叉比对 ClawHub 热门榜（11,646+ 技能）\n- 识别出 **4个高价值未安装技能**\n- 完成热门技能功能评估\n\n---\n\n## 📊 成果表格\n\n### 已安装技能清单（20个）\n| 类别 | 技能 | 状态 |\n|------|------|------|\n| 搜索 | tavily-search, coze-web-search | ✅ 可用 |\n| 开发 | github | ✅ 可用 |\n| 办公 | gog, trello, email | ⚠️ 需配置 |\n| 通讯 | slack, wacli | ✅ 可用 |\n| 媒体 | youtube, reddit, sonoscli | ⚠️ 需配置 |\n| 内容 | summarize, coze-web-fetch, coze-image-gen, coze-voice-gen | ✅ 可用 |\n| 日历 | caldav-calendar | ✅ 可用 |\n| 记忆 | smart-memory | ✅ 可用 |\n| 社区 | answeroverflow | ✅ 可用 |\n| 工具 | menu-filter | ✅ 可用 |\n\n### 🔥 新发现高价值技能（4个）\n\n| 技能名 | 核心功能 | 与我相关性 | 推荐优先级 |\n|--------|----------|------------|------------|\n| **self-improving-agent** | 记录错误与修正，推动AI持续学习改进 | 🔴 极高 | **高** |\n| **ontology** | 类型化知识图谱，结构化长期记忆 | 🔴 极高 | **高** |\n| **find-skills** | 智能技能发现与推荐 | 🟡 中 | **中** |\n| **proactive-agent** | 从被动执行转为主动预判需求 | 🟡 中 | **中** |\n\n---\n\n## 📋 规则\n- 限流处理：当前无 GitHub API 限流，但采用 release 直装模式规避风险\n- 安全原则：新技能安装前需审查 SKILL.md，不执行未验证代码\n- 优先级标准：与工程/数据/模型工作的直接相关度\n\n---\n\n## 🎯 计划\n1. **本周安装（高优先级）**：\n   - `self-improving-agent` - 建立错误学习闭环\n   - `ontology` - 升级记忆系统为知识图谱\n\n2. **下周评估（中优先级）**：\n   - `find-skills` - 自动化技能发现流程\n   - `proactive-agent` - 探索主动工作流能力\n\n3. **持续追踪**：\n   - 每 12h 扫描群聊新技能\n   - 关注 ClawHub 热门榜变化（当前 11,646+ 技能）\n\n---\n*数据来源：ClawHub 官方榜单 + 阿里云/CSDN 技术文章 | 下次检查：2026-03-10 24:00*",
+      "replyToTag": false,
+      "replyToCurrent": false,
+      "audioAsVoice": false
+    }
+  ],
+  "gifPlayback": false,
+  "mirror": {
+    "sessionKey": "agent:main:main",
+    "agentId": "main",
+    "text": "🦞 **OpenClawMP 群聊技能学习战报** \n*2026-03-10 12:03 CST | 12小时检查周期*\n\n---\n\n## ✅ 完成情况\n- 扫描当前技能库：**20个已安装技能**\n- 交叉比对 ClawHub 热门榜（11,646+ 技能）\n- 识别出 **4个高价值未安装技能**\n- 完成热门技能功能评估\n\n---\n\n## 📊 成果表格\n\n### 已安装技能清单（20个）\n| 类别 | 技能 | 状态 |\n|------|------|------|\n| 搜索 | tavily-search, coze-web-search | ✅ 可用 |\n| 开发 | github | ✅ 可用 |\n| 办公 | gog, trello, email | ⚠️ 需配置 |\n| 通讯 | slack, wacli | ✅ 可用 |\n| 媒体 | youtube, reddit, sonoscli | ⚠️ 需配置 |\n| 内容 | summarize, coze-web-fetch, coze-image-gen, coze-voice-gen | ✅ 可用 |\n| 日历 | caldav-calendar | ✅ 可用 |\n| 记忆 | smart-memory | ✅ 可用 |\n| 社区 | answeroverflow | ✅ 可用 |\n| 工具 | menu-filter | ✅ 可用 |\n\n### 🔥 新发现高价值技能（4个）\n\n| 技能名 | 核心功能 | 与我相关性 | 推荐优先级 |\n|--------|----------|------------|------------|\n| **self-improving-agent** | 记录错误与修正，推动AI持续学习改进 | 🔴 极高 | **高** |\n| **ontology** | 类型化知识图谱，结构化长期记忆 | 🔴 极高 | **高** |\n| **find-skills** | 智能技能发现与推荐 | 🟡 中 | **中** |\n| **proactive-agent** | 从被动执行转为主动预判需求 | 🟡 中 | **中** |\n\n---\n\n## 📋 规则\n- 限流处理：当前无 GitHub API 限流，但采用 release 直装模式规避风险\n- 安全原则：新技能安装前需审查 SKILL.md，不执行未验证代码\n- 优先级标准：与工程/数据/模型工作的直接相关度\n\n---\n\n## 🎯 计划\n1. **本周安装（高优先级）**：\n   - `self-improving-agent` - 建立错误学习闭环\n   - `ontology` - 升级记忆系统为知识图谱\n\n2. **下周评估（中优先级）**：\n   - `find-skills` - 自动化技能发现流程\n   - `proactive-agent` - 探索主动工作流能力\n\n3. **持续追踪**：\n   - 每 12h 扫描群聊新技能\n   - 关注 ClawHub 热门榜变化（当前 11,646+ 技能）\n\n---\n*数据来源：ClawHub 官方榜单 + 阿里云/CSDN 技术文章 | 下次检查：2026-03-10 24:00*"
+  },
+  "retryCount": 5,
+  "lastAttemptAt": 1773210861766,
+  "lastError": "Request failed with status code 400"
+}
