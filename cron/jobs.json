@@ -113,15 +113,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773223266881,
+        "nextRunAtMs": 1773226866881,
         "lastRunAtMs": 1773219666888,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
         "lastDurationMs": 249955,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
-        "lastDelivered": true,
-        "runningAtMs": 1773223278630
+        "lastDelivered": true
       }
     },
     {
