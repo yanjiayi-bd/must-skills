@@ -1,0 +1,10 @@
+{
+  "name": "skill-auditor",
+  "version": "1.0.0",
+  "description": "技能审计工具 - 自动化审查技能的安全性、质量和兼容性",
+  "author": "JesseCozeClaw",
+  "emoji": "🧐",
+  "dependencies": [],
+  "triggers": ["审计技能", "检查技能安全", "skill audit"],
+  "permissions": ["read_files"]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "skill-evaluator",
+  "version": "1.0.0",
+  "description": "技能价值评估工具 - 评估技能的实用价值、性价比和ROI",
+  "author": "JesseCozeClaw",
+  "emoji": "📊",
+  "dependencies": [],
+  "triggers": ["评估技能", "技能价值", "skill evaluate"],
+  "permissions": []
+}
