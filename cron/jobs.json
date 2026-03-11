@@ -6,7 +6,7 @@
       "name": "daily-brainstorm",
       "enabled": true,
       "createdAtMs": 1772679214739,
-      "updatedAtMs": 1773136834045,
+      "updatedAtMs": 1773223276615,
       "schedule": {
         "kind": "cron",
         "expr": "0 18 * * *",
@@ -23,11 +23,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773223200000,
-        "lastRunAtMs": 1773136800011,
+        "nextRunAtMs": 1773309600000,
+        "lastRunAtMs": 1773223200011,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 34034,
+        "lastDurationMs": 76604,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
@@ -120,7 +120,8 @@
         "lastDurationMs": 249955,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
-        "lastDelivered": true
+        "lastDelivered": true,
+        "runningAtMs": 1773223278630
       }
     },
     {

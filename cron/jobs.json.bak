@@ -6,7 +6,7 @@
       "name": "daily-brainstorm",
       "enabled": true,
       "createdAtMs": 1772679214739,
-      "updatedAtMs": 1773136834045,
+      "updatedAtMs": 1773223276615,
       "schedule": {
         "kind": "cron",
         "expr": "0 18 * * *",
@@ -23,11 +23,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773223200000,
-        "lastRunAtMs": 1773136800011,
+        "nextRunAtMs": 1773309600000,
+        "lastRunAtMs": 1773223200011,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 34034,
+        "lastDurationMs": 76604,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
@@ -95,7 +95,7 @@
       "name": "skill-install-check",
       "enabled": true,
       "createdAtMs": 1772679224036,
-      "updatedAtMs": 1773216409195,
+      "updatedAtMs": 1773219916843,
       "schedule": {
         "kind": "cron",
         "expr": "0 * * * *",
@@ -113,15 +113,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773219666881,
-        "lastRunAtMs": 1773216066896,
+        "nextRunAtMs": 1773223266881,
+        "lastRunAtMs": 1773219666888,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 342299,
+        "lastDurationMs": 249955,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
-        "lastDelivered": true,
-        "runningAtMs": 1773219666885
+        "lastDelivered": true
       }
     },
     {
