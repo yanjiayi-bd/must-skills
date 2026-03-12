@@ -95,7 +95,7 @@
       "name": "skill-install-check",
       "enabled": true,
       "createdAtMs": 1772679224036,
-      "updatedAtMs": 1773306330911,
+      "updatedAtMs": 1773309865993,
       "schedule": {
         "kind": "cron",
         "expr": "0 * * * *",
@@ -113,15 +113,15 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773309666881,
-        "lastRunAtMs": 1773306066889,
+        "nextRunAtMs": 1773313266881,
+        "lastRunAtMs": 1773309666890,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 264022,
+        "lastDurationMs": 199103,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true,
-        "runningAtMs": 1773309666886
+        "runningAtMs": 1773313266889
       }
     },
     {
