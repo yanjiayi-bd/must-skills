@@ -38,7 +38,7 @@
       "name": "weekly-review",
       "enabled": true,
       "createdAtMs": 1772679217717,
-      "updatedAtMs": 1772780438209,
+      "updatedAtMs": 1773385264860,
       "schedule": {
         "kind": "cron",
         "expr": "0 15 * * 5",
@@ -55,11 +55,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773385200000,
-        "lastRunAtMs": 1772780400011,
+        "nextRunAtMs": 1773990000000,
+        "lastRunAtMs": 1773385200011,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 38198,
+        "lastDurationMs": 64849,
         "lastDelivered": true,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0
@@ -95,7 +95,7 @@
       "name": "skill-install-check",
       "enabled": true,
       "createdAtMs": 1772679224036,
-      "updatedAtMs": 1773381814436,
+      "updatedAtMs": 1773385352196,
       "schedule": {
         "kind": "cron",
         "expr": "0 * * * *",
@@ -113,11 +113,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773385266881,
-        "lastRunAtMs": 1773381682472,
+        "nextRunAtMs": 1773388866881,
+        "lastRunAtMs": 1773385266890,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 131964,
+        "lastDurationMs": 85306,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
