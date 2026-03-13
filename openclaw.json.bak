@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.3.2",
-    "lastTouchedAt": "2026-03-04T08:11:12.570Z"
+    "lastTouchedVersion": "2026.3.11",
+    "lastTouchedAt": "2026-03-13T06:55:54.725Z"
   },
   "wizard": {
     "lastRunAt": "2026-02-05T16:16:05.545Z",
@@ -275,7 +275,7 @@
   "agents": {
     "defaults": {
       "model": {
-        "primary": "coze/kimi-k2-5-260127"
+        "primary": "coze/doubao-seed-2-0-pro-260215"
       },
       "workspace": "/workspace/projects/workspace",
       "compaction": {
@@ -452,6 +452,14 @@
     "entries": {
       "feishu": {
         "enabled": true
+      },
+      "skillhub": {
+        "enabled": true,
+        "config": {
+          "primaryCli": "skillhub",
+          "fallbackCli": "clawhub",
+          "primaryLabel": "cn-optimized"
+        }
       }
     },
     "installs": {}
