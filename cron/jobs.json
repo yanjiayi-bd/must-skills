@@ -6,7 +6,7 @@
       "name": "daily-brainstorm",
       "enabled": true,
       "createdAtMs": 1772679214739,
-      "updatedAtMs": 1773568917848,
+      "updatedAtMs": 1773655221533,
       "schedule": {
         "kind": "cron",
         "expr": "0 18 * * *",
@@ -23,14 +23,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773655200000,
-        "lastRunAtMs": 1773568898446,
-        "lastRunStatus": "error",
-        "lastStatus": "error",
-        "lastDurationMs": 19402,
-        "lastDeliveryStatus": "unknown",
-        "consecutiveErrors": 2,
-        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+        "nextRunAtMs": 1773741600000,
+        "lastRunAtMs": 1773655200010,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 21523,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0,
+        "lastDelivered": true
       }
     },
     {
@@ -95,7 +95,7 @@
       "name": "skill-install-check",
       "enabled": true,
       "createdAtMs": 1772679224036,
-      "updatedAtMs": 1773651838952,
+      "updatedAtMs": 1773659012429,
       "schedule": {
         "kind": "cron",
         "expr": "0 * * * *",
@@ -113,11 +113,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773655266881,
-        "lastRunAtMs": 1773651666890,
+        "nextRunAtMs": 1773662466881,
+        "lastRunAtMs": 1773658866888,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 172062,
+        "lastDurationMs": 145541,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
