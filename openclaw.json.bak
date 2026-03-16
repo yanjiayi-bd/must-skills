@@ -1,7 +1,7 @@
 {
   "meta": {
     "lastTouchedVersion": "2026.3.11",
-    "lastTouchedAt": "2026-03-13T06:55:54.725Z"
+    "lastTouchedAt": "2026-03-13T06:55:58.564Z"
   },
   "wizard": {
     "lastRunAt": "2026-02-05T16:16:05.545Z",
@@ -451,14 +451,15 @@
   "plugins": {
     "entries": {
       "feishu": {
-        "enabled": true
+        "enabled": false
       },
       "skillhub": {
         "enabled": true,
         "config": {
           "primaryCli": "skillhub",
           "fallbackCli": "clawhub",
-          "primaryLabel": "cn-optimized"
+          "primaryLabel": "cn-optimized",
+          "fallbackLabel": "public-registry"
         }
       }
     },

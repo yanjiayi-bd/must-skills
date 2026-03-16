@@ -6,6 +6,12 @@
       "zip_url": "https://lightmake.site/api/v1/download?slug=xhs",
       "source": "skillhub",
       "version": "1.2.5"
+    },
+    "skill-installer": {
+      "name": "Clawhub",
+      "zip_url": "https://lightmake.site/api/v1/download?slug=skill-installer",
+      "source": "skillhub",
+      "version": "1.1.1"
     }
   }
 }

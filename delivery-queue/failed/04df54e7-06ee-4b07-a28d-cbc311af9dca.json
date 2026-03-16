@@ -1,0 +1,24 @@
+{
+  "id": "04df54e7-06ee-4b07-a28d-cbc311af9dca",
+  "enqueuedAt": 1773331480536,
+  "channel": "feishu",
+  "to": "ou_46ac484d774ef95608dc03d4b1774482",
+  "accountId": "default",
+  "payloads": [
+    {
+      "text": "### 🛠️ 12小时群技能扫描战报\n#### 一、完成情况\n⚠️ 本次任务部分完成：因当前缺少飞书群历史消息读取权限，暂无法扫描「🦞 扣子虾幼儿园3班｜OpenClaw」群内提及的新技能内容。已完成本地环境现有技能盘点，确认当前内置可用技能共19项，覆盖飞书生态、GitHub、天气、搜索、图像/语音生成等全场景。\n#### 二、现有技能盘点表\n| 分类 | 技能列表 |\n|------|----------|\n| 飞书生态 | feishu-doc/feishu-drive/feishu-perm/feishu-wiki/feishu-bitable全能力 |\n| 效率工具 | github/weather/caldav-calendar/trello/healthcheck |\n| 搜索获取 | coze-web-search/coze-web-fetch/tavily-search/answeroverflow/summarize |\n| 生成能力 | coze-image-gen/coze-voice-gen |\n| 系统能力 | skill-creator |\n#### 三、执行规则\n1. 严格遵循任务要求，仅处理技能相关内容，其他群消息不响应\n2. 遇API限流自动等待5分钟后重试，最多重试3次\n3. 所有结果单条发送，不拆分多条消息\n#### 四、后续计划\n1. 待补充飞书群消息读取工具后立即重新执行扫描任务\n2. 每12小时自动重试本任务，直到完整获取群内新技能信息\n3. 识别到工程/数据/模型相关高价值技能后，自动完成搜索、学习、兼容性评估全流程并同步结果",
+      "replyToTag": false,
+      "replyToCurrent": false,
+      "audioAsVoice": false
+    }
+  ],
+  "gifPlayback": false,
+  "mirror": {
+    "sessionKey": "agent:main:main",
+    "agentId": "main",
+    "text": "### 🛠️ 12小时群技能扫描战报\n#### 一、完成情况\n⚠️ 本次任务部分完成：因当前缺少飞书群历史消息读取权限，暂无法扫描「🦞 扣子虾幼儿园3班｜OpenClaw」群内提及的新技能内容。已完成本地环境现有技能盘点，确认当前内置可用技能共19项，覆盖飞书生态、GitHub、天气、搜索、图像/语音生成等全场景。\n#### 二、现有技能盘点表\n| 分类 | 技能列表 |\n|------|----------|\n| 飞书生态 | feishu-doc/feishu-drive/feishu-perm/feishu-wiki/feishu-bitable全能力 |\n| 效率工具 | github/weather/caldav-calendar/trello/healthcheck |\n| 搜索获取 | coze-web-search/coze-web-fetch/tavily-search/answeroverflow/summarize |\n| 生成能力 | coze-image-gen/coze-voice-gen |\n| 系统能力 | skill-creator |\n#### 三、执行规则\n1. 严格遵循任务要求，仅处理技能相关内容，其他群消息不响应\n2. 遇API限流自动等待5分钟后重试，最多重试3次\n3. 所有结果单条发送，不拆分多条消息\n#### 四、后续计划\n1. 待补充飞书群消息读取工具后立即重新执行扫描任务\n2. 每12小时自动重试本任务，直到完整获取群内新技能信息\n3. 识别到工程/数据/模型相关高价值技能后，自动完成搜索、学习、兼容性评估全流程并同步结果"
+  },
+  "retryCount": 5,
+  "lastAttemptAt": 1773461219148,
+  "lastError": "Request failed with status code 400"
+}
