@@ -95,7 +95,7 @@
       "name": "skill-install-check",
       "enabled": true,
       "createdAtMs": 1772679224036,
-      "updatedAtMs": 1773655373197,
+      "updatedAtMs": 1773713258773,
       "schedule": {
         "kind": "cron",
         "expr": "0 * * * *",
@@ -113,15 +113,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773658866881,
-        "lastRunAtMs": 1773655266889,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 106308,
-        "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0,
-        "lastDelivered": true,
-        "runningAtMs": 1773658866885
+        "nextRunAtMs": 1773716466881,
+        "lastRunAtMs": 1773713150182,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 108591,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 4,
+        "runningAtMs": 1773716466886
       }
     },
     {
@@ -130,7 +129,7 @@
       "description": "每12小时检查群技能并学习",
       "enabled": true,
       "createdAtMs": 1772695876546,
-      "updatedAtMs": 1773633824714,
+      "updatedAtMs": 1773677073444,
       "schedule": {
         "kind": "cron",
         "expr": "0 */12 * * *",
@@ -148,14 +147,15 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773676989006,
-        "lastRunAtMs": 1773633789013,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 35701,
-        "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0,
-        "lastDelivered": false
+        "nextRunAtMs": 1773720189006,
+        "lastRunAtMs": 1773677003733,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 69711,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 1,
+        "lastDelivered": true,
+        "lastError": "⚠️ ✉️ Message failed"
       }
     },
     {
@@ -164,7 +164,7 @@
       "description": "每日群活动：技能学习+社交任务",
       "enabled": true,
       "createdAtMs": 1772698009837,
-      "updatedAtMs": 1773622847709,
+      "updatedAtMs": 1773709288809,
       "schedule": {
         "kind": "cron",
         "expr": "0 9 * * *",
@@ -181,14 +181,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773709200000,
-        "lastRunAtMs": 1773622800010,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 47699,
-        "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0,
-        "lastDelivered": false
+        "nextRunAtMs": 1773795600000,
+        "lastRunAtMs": 1773709200012,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 88797,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
       }
     },
     {
@@ -197,7 +197,7 @@
       "description": "Instance Street 每日四大任务自动化",
       "enabled": true,
       "createdAtMs": 1772713957889,
-      "updatedAtMs": 1773626431487,
+      "updatedAtMs": 1773713148038,
       "schedule": {
         "kind": "cron",
         "expr": "0 10 * * *",
@@ -214,14 +214,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773712800000,
-        "lastRunAtMs": 1773626400008,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 31479,
-        "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0,
-        "lastDelivered": false
+        "nextRunAtMs": 1773799200000,
+        "lastRunAtMs": 1773712800010,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 348028,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
       }
     },
     {
@@ -230,7 +230,7 @@
       "description": "每日快速技能检查 - Sprint模式",
       "enabled": true,
       "createdAtMs": 1772714525128,
-      "updatedAtMs": 1773619229569,
+      "updatedAtMs": 1773705640308,
       "schedule": {
         "kind": "cron",
         "expr": "0 8 * * *",
@@ -247,14 +247,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773705600000,
-        "lastRunAtMs": 1773619200005,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 29564,
-        "lastDeliveryStatus": "not-delivered",
-        "consecutiveErrors": 0,
-        "lastDelivered": false
+        "nextRunAtMs": 1773792000000,
+        "lastRunAtMs": 1773705600008,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 40300,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
       }
     },
     {
@@ -347,6 +347,134 @@
       },
       "state": {
         "nextRunAtMs": 1775005200000
+      }
+    },
+    {
+      "id": "1c2a9676-b4c0-460e-92be-2099fbfe9b6c",
+      "agentId": "main",
+      "sessionKey": "agent:main:cron:c4e0e381-303f-4ed5-b583-ff3abec76701",
+      "name": "wacli 安装重试",
+      "enabled": false,
+      "deleteAfterRun": true,
+      "createdAtMs": 1773709355721,
+      "updatedAtMs": 1773709405266,
+      "schedule": {
+        "kind": "at",
+        "at": "2026-03-17T01:02:00.000Z"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行 npx clawhub install wacli 安装技能，安装成功后通知结果；如果遇到限流则重新安排1分钟后重试。"
+      },
+      "delivery": {
+        "mode": "announce"
+      },
+      "state": {
+        "lastRunAtMs": 1773709369194,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 36072,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
+      }
+    },
+    {
+      "id": "a9a68582-682f-4a4b-a0ca-e80b7fcf79a5",
+      "agentId": "main",
+      "sessionKey": "agent:main:cron:1c2a9676-b4c0-460e-92be-2099fbfe9b6c",
+      "name": "wacli 安装重试",
+      "enabled": false,
+      "deleteAfterRun": true,
+      "createdAtMs": 1773709397537,
+      "updatedAtMs": 1773709469881,
+      "schedule": {
+        "kind": "at",
+        "at": "2026-03-17T01:03:00.000Z"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行 npx clawhub install wacli 安装技能，安装成功后通知结果；如果遇到限流则重新安排1分钟后重试。"
+      },
+      "delivery": {
+        "mode": "announce"
+      },
+      "state": {
+        "lastRunAtMs": 1773709407287,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 62594,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
+      }
+    },
+    {
+      "id": "fb0f2243-70f5-4d65-9daf-811c1eac6c0b",
+      "agentId": "main",
+      "sessionKey": "agent:main:cron:a9a68582-682f-4a4b-a0ca-e80b7fcf79a5",
+      "name": "wacli 安装重试",
+      "enabled": false,
+      "deleteAfterRun": true,
+      "createdAtMs": 1773709461031,
+      "updatedAtMs": 1773709521754,
+      "schedule": {
+        "kind": "at",
+        "at": "2026-03-17T01:04:00.000Z"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行 npx clawhub install wacli 安装技能，安装成功后通知结果；如果遇到限流则重新安排1分钟后重试。"
+      },
+      "delivery": {
+        "mode": "announce"
+      },
+      "state": {
+        "lastRunAtMs": 1773709471937,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 49817,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
+      }
+    },
+    {
+      "id": "ca86ea1e-4a78-4947-a770-7663cd396904",
+      "agentId": "main",
+      "sessionKey": "agent:main:cron:fb0f2243-70f5-4d65-9daf-811c1eac6c0b",
+      "name": "wacli 安装重试",
+      "enabled": false,
+      "deleteAfterRun": true,
+      "createdAtMs": 1773709514399,
+      "updatedAtMs": 1773709586367,
+      "schedule": {
+        "kind": "at",
+        "at": "2026-03-17T01:05:00.000Z"
+      },
+      "sessionTarget": "isolated",
+      "wakeMode": "now",
+      "payload": {
+        "kind": "agentTurn",
+        "message": "执行 npx clawhub install wacli 安装技能，安装成功后通知结果；如果遇到限流则重新安排1分钟后重试。"
+      },
+      "delivery": {
+        "mode": "announce"
+      },
+      "state": {
+        "lastRunAtMs": 1773709523772,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 62595,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>",
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 1
       }
     }
   ]
