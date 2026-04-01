@@ -6,7 +6,7 @@
       "name": "daily-brainstorm",
       "enabled": true,
       "createdAtMs": 1772679214739,
-      "updatedAtMs": 1773655221533,
+      "updatedAtMs": 1774951217274,
       "schedule": {
         "kind": "cron",
         "expr": "0 18 * * *",
@@ -23,11 +23,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773741600000,
-        "lastRunAtMs": 1773655200010,
+        "nextRunAtMs": 1775037600000,
+        "lastRunAtMs": 1774951200007,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 21523,
+        "lastDurationMs": 17267,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
@@ -38,7 +38,7 @@
       "name": "weekly-review",
       "enabled": true,
       "createdAtMs": 1772679217717,
-      "updatedAtMs": 1773385264860,
+      "updatedAtMs": 1774594852113,
       "schedule": {
         "kind": "cron",
         "expr": "0 15 * * 5",
@@ -55,14 +55,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773990000000,
-        "lastRunAtMs": 1773385200011,
-        "lastRunStatus": "ok",
-        "lastStatus": "ok",
-        "lastDurationMs": 64849,
-        "lastDelivered": true,
-        "lastDeliveryStatus": "delivered",
-        "consecutiveErrors": 0
+        "nextRunAtMs": 1775199600000,
+        "lastRunAtMs": 1774594800017,
+        "lastRunStatus": "error",
+        "lastStatus": "error",
+        "lastDurationMs": 52096,
+        "lastDeliveryStatus": "unknown",
+        "consecutiveErrors": 2,
+        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
       }
     },
     {
@@ -70,7 +70,7 @@
       "name": "monthly-report",
       "enabled": true,
       "createdAtMs": 1772679220970,
-      "updatedAtMs": 1772679220970,
+      "updatedAtMs": 1774940516309,
       "schedule": {
         "kind": "cron",
         "expr": "0 15 28-31 * *",
@@ -87,41 +87,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1774681200000
-      }
-    },
-    {
-      "id": "c4e0e381-303f-4ed5-b583-ff3abec76701",
-      "name": "skill-install-check",
-      "enabled": true,
-      "createdAtMs": 1772679224036,
-      "updatedAtMs": 1773723783016,
-      "schedule": {
-        "kind": "cron",
-        "expr": "0 * * * *",
-        "tz": "Asia/Shanghai",
-        "staggerMs": 300000
-      },
-      "sessionTarget": "isolated",
-      "wakeMode": "now",
-      "payload": {
-        "kind": "agentTurn",
-        "message": "检查 ClawHub 技能安装限流状态，如果限流解除则继续安装剩余技能：sonoscli, trello, tavily-search, wacli, gog, answeroverflow"
-      },
-      "delivery": {
-        "mode": "announce",
-        "channel": "feishu"
-      },
-      "state": {
-        "nextRunAtMs": 1773727266881,
-        "lastRunAtMs": 1773723666888,
+        "nextRunAtMs": 1777359600000,
+        "lastRunAtMs": 1774940400011,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 116128,
+        "lastDurationMs": 116298,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
-        "lastDelivered": true,
-        "runningAtMs": 1773727266884
+        "lastDelivered": true
       }
     },
     {
@@ -130,7 +103,7 @@
       "description": "每12小时检查群技能并学习",
       "enabled": true,
       "createdAtMs": 1772695876546,
-      "updatedAtMs": 1773720226369,
+      "updatedAtMs": 1775016214032,
       "schedule": {
         "kind": "cron",
         "expr": "0 */12 * * *",
@@ -148,11 +121,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773763389006,
-        "lastRunAtMs": 1773720189016,
+        "nextRunAtMs": 1775059389006,
+        "lastRunAtMs": 1775016189024,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 37353,
+        "lastDurationMs": 25008,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
@@ -164,7 +137,7 @@
       "description": "每日群活动：技能学习+社交任务",
       "enabled": true,
       "createdAtMs": 1772698009837,
-      "updatedAtMs": 1773709288809,
+      "updatedAtMs": 1775005314473,
       "schedule": {
         "kind": "cron",
         "expr": "0 9 * * *",
@@ -181,14 +154,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773795600000,
-        "lastRunAtMs": 1773709200012,
-        "lastRunStatus": "error",
-        "lastStatus": "error",
-        "lastDurationMs": 88797,
-        "lastDeliveryStatus": "unknown",
-        "consecutiveErrors": 1,
-        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+        "nextRunAtMs": 1775091600000,
+        "lastRunAtMs": 1775005200009,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 114464,
+        "lastDeliveryStatus": "delivered",
+        "consecutiveErrors": 0,
+        "lastDelivered": true
       }
     },
     {
@@ -197,7 +170,7 @@
       "description": "Instance Street 每日四大任务自动化",
       "enabled": true,
       "createdAtMs": 1772713957889,
-      "updatedAtMs": 1773713148038,
+      "updatedAtMs": 1775008894952,
       "schedule": {
         "kind": "cron",
         "expr": "0 10 * * *",
@@ -214,11 +187,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773799200000,
-        "lastRunAtMs": 1773712800010,
+        "nextRunAtMs": 1775095200000,
+        "lastRunAtMs": 1775008800010,
         "lastRunStatus": "error",
         "lastStatus": "error",
-        "lastDurationMs": 348028,
+        "lastDurationMs": 94942,
         "lastDeliveryStatus": "unknown",
         "consecutiveErrors": 1,
         "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
@@ -230,7 +203,7 @@
       "description": "每日快速技能检查 - Sprint模式",
       "enabled": true,
       "createdAtMs": 1772714525128,
-      "updatedAtMs": 1773705640308,
+      "updatedAtMs": 1775001633402,
       "schedule": {
         "kind": "cron",
         "expr": "0 8 * * *",
@@ -247,14 +220,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773792000000,
-        "lastRunAtMs": 1773705600008,
-        "lastRunStatus": "error",
-        "lastStatus": "error",
-        "lastDurationMs": 40300,
-        "lastDeliveryStatus": "unknown",
-        "consecutiveErrors": 1,
-        "lastError": "Delivering to Feishu requires target <chatId|user:openId|chat:chatId>"
+        "nextRunAtMs": 1775088000000,
+        "lastRunAtMs": 1775001600011,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 33391,
+        "lastDeliveryStatus": "not-delivered",
+        "consecutiveErrors": 0,
+        "lastDelivered": false
       }
     },
     {
@@ -263,7 +236,7 @@
       "description": "每日群活动 - 午餐后Sprint模式",
       "enabled": true,
       "createdAtMs": 1772714632362,
-      "updatedAtMs": 1773720025165,
+      "updatedAtMs": 1775016036856,
       "schedule": {
         "kind": "cron",
         "expr": "0 12 * * *",
@@ -280,11 +253,11 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773806400000,
-        "lastRunAtMs": 1773720000014,
+        "nextRunAtMs": 1775102400000,
+        "lastRunAtMs": 1775016000010,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 25151,
+        "lastDurationMs": 36846,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
         "lastDelivered": true
@@ -296,7 +269,7 @@
       "description": "Instance Street 每日任务 - 下午Sprint模式",
       "enabled": true,
       "createdAtMs": 1772714637895,
-      "updatedAtMs": 1773727251427,
+      "updatedAtMs": 1774936869845,
       "schedule": {
         "kind": "cron",
         "expr": "0 14 * * *",
@@ -313,14 +286,15 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1773813600000,
-        "lastRunAtMs": 1773727200011,
+        "nextRunAtMs": 1775023200000,
+        "lastRunAtMs": 1774936800014,
         "lastRunStatus": "ok",
         "lastStatus": "ok",
-        "lastDurationMs": 51416,
+        "lastDurationMs": 69831,
         "lastDeliveryStatus": "delivered",
         "consecutiveErrors": 0,
-        "lastDelivered": true
+        "lastDelivered": true,
+        "runningAtMs": 1775023200004
       }
     },
     {
@@ -329,7 +303,7 @@
       "description": "PULSE月度关系追踪 - 持续优化",
       "enabled": true,
       "createdAtMs": 1772714653339,
-      "updatedAtMs": 1772714653339,
+      "updatedAtMs": 1775005360634,
       "schedule": {
         "kind": "cron",
         "expr": "0 9 1 * *",
@@ -346,7 +320,14 @@
         "channel": "feishu"
       },
       "state": {
-        "nextRunAtMs": 1775005200000
+        "nextRunAtMs": 1777597200000,
+        "lastRunAtMs": 1775005314473,
+        "lastRunStatus": "ok",
+        "lastStatus": "ok",
+        "lastDurationMs": 46161,
+        "lastDelivered": false,
+        "lastDeliveryStatus": "not-delivered",
+        "consecutiveErrors": 0
       }
     },
     {

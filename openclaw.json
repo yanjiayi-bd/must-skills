@@ -1,12 +1,12 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.3.12",
-    "lastTouchedAt": "2026-03-16T08:34:25.704Z"
+    "lastTouchedVersion": "2026.3.31",
+    "lastTouchedAt": "2026-04-01T06:52:46.374Z"
   },
   "wizard": {
-    "lastRunAt": "2026-02-05T16:16:05.545Z",
-    "lastRunVersion": "2026.2.1",
-    "lastRunCommand": "onboard",
+    "lastRunAt": "2026-04-01T06:52:46.250Z",
+    "lastRunVersion": "2026.3.31",
+    "lastRunCommand": "doctor",
     "lastRunMode": "local"
   },
   "browser": {
@@ -287,6 +287,9 @@
       "maxConcurrent": 4,
       "subagents": {
         "maxConcurrent": 8
+      },
+      "imageGenerationModel": {
+        "primary": "google/gemini-3-pro-image-preview"
       }
     }
   },
@@ -400,9 +403,6 @@
       "local-places": {
         "enabled": false
       },
-      "nano-banana-pro": {
-        "enabled": false
-      },
       "nano-pdf": {
         "enabled": false
       },
@@ -451,20 +451,18 @@
     }
   },
   "plugins": {
+    "allow": [
+      "openclaw-lark",
+      "browser"
+    ],
     "entries": {
       "feishu": {
         "enabled": false
       },
-      "skillhub": {
-        "enabled": true,
-        "config": {
-          "primaryCli": "skillhub",
-          "fallbackCli": "clawhub",
-          "primaryLabel": "cn-optimized",
-          "fallbackLabel": "public-registry"
-        }
-      },
       "openclaw-lark": {
+        "enabled": true
+      },
+      "browser": {
         "enabled": true
       }
     },
@@ -482,9 +480,6 @@
         "resolvedAt": "2026-03-16T08:33:59.099Z",
         "installedAt": "2026-03-16T08:34:21.353Z"
       }
-    },
-    "allow": [
-      "openclaw-lark"
-    ]
+    }
   }
 }

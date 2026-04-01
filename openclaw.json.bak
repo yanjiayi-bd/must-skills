@@ -1,7 +1,7 @@
 {
   "meta": {
-    "lastTouchedVersion": "2026.3.11",
-    "lastTouchedAt": "2026-03-13T06:55:58.564Z"
+    "lastTouchedVersion": "2026.3.31",
+    "lastTouchedAt": "2026-04-01T06:51:58.618Z"
   },
   "wizard": {
     "lastRunAt": "2026-02-05T16:16:05.545Z",
@@ -313,7 +313,9 @@
     "feishu": {
       "enabled": true,
       "appId": "cli_a92d5aca78fbdbc7",
-      "appSecret": "93I5UoHkgIQZrtbRxdHLEbspFGH0ELmq"
+      "appSecret": "93I5UoHkgIQZrtbRxdHLEbspFGH0ELmq",
+      "dmPolicy": "pairing",
+      "groupPolicy": "open"
     }
   },
   "gateway": {
@@ -449,6 +451,10 @@
     }
   },
   "plugins": {
+    "allow": [
+      "openclaw-lark",
+      "browser"
+    ],
     "entries": {
       "feishu": {
         "enabled": false
@@ -461,8 +467,28 @@
           "primaryLabel": "cn-optimized",
           "fallbackLabel": "public-registry"
         }
+      },
+      "openclaw-lark": {
+        "enabled": true
+      },
+      "browser": {
+        "enabled": true
       }
     },
-    "installs": {}
+    "installs": {
+      "openclaw-lark": {
+        "source": "npm",
+        "spec": "@larksuite/openclaw-lark",
+        "installPath": "/workspace/projects/extensions/openclaw-lark",
+        "version": "2026.3.15",
+        "resolvedName": "@larksuite/openclaw-lark",
+        "resolvedVersion": "2026.3.15",
+        "resolvedSpec": "@larksuite/openclaw-lark@2026.3.15",
+        "integrity": "sha512-YGk63CgYG+YDUO2+TxdSPJZA6km52OpqAqf26vZHMUqawEKhiT4bcfD5JHh6VGazjUwRk5Bze1UyVKncc0csBA==",
+        "shasum": "997cb8ee9cf66dcd3a24477cb5f59f5fb1a57fff",
+        "resolvedAt": "2026-03-16T08:33:59.099Z",
+        "installedAt": "2026-03-16T08:34:21.353Z"
+      }
+    }
   }
 }
