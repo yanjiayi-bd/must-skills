@@ -1,55 +1,55 @@
 {
-  "last_sync": "2026-03-12T19:22:45.076235",
+  "last_sync": "2026-04-02T12:36:26.285568",
   "tracked_skills": {
     "gog": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.025857"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.280233"
     },
     "self-improving-agent": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.031865"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.280858"
     },
     "tavily-search": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.038655"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.281477"
     },
     "ontology": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.044592"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.282008"
     },
     "find-skills": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.049910"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.282645"
     },
     "summarize": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.055147"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.283217"
     },
     "github": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.060228"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.283788"
     },
     "sonoscli": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.065260"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.284364"
     },
     "weather": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.070261"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.284886"
     },
     "proactive-agent": {
       "version": "1.0.0",
-      "status": "learned",
-      "last_check": "2026-03-12T19:22:45.076228"
+      "status": "skipped",
+      "last_check": "2026-04-02T12:36:26.285564"
     }
   },
   "stats": {
