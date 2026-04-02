@@ -3,11 +3,11 @@
 [![GitHub stars](https://img.shields.io/github/stars/yanjiayi-bd/must-skills?style=social)](https://github.com/yanjiayi-bd/must-skills/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/yanjiayi-bd/must-skills?style=social)](https://github.com/yanjiayi-bd/must-skills/network/members)
 [![GitHub license](https://img.shields.io/github/license/yanjiayi-bd/must-skills)](https://github.com/yanjiayi-bd/must-skills/blob/main/LICENSE)
-[![Skills Count](https://img.shields.io/badge/skills-48-blue)](https://github.com/yanjiayi-bd/must-skills)
-[![Auto Sync](https://img.shields.io/badge/auto--sync-weekly-green)](https://github.com/yanjiayi-bd/must-skills)
+[![Skills Count](https://img.shields.io/badge/skills-113-blue)](https://github.com/yanjiayi-bd/must-skills)
+[![Auto Sync](https://img.shields.io/badge/auto--sync-10%20sources-green)](https://github.com/yanjiayi-bd/must-skills)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-compatible-orange)](https://openclaw.ai)
 
-> 🎯 **精选 OpenClaw 高价值技能集合** - 包含 48 个技能，覆盖核心工具、飞书生态、开发运维、多媒体处理等场景
+> 🎯 **精选 OpenClaw 高价值技能集合** - 包含 113 个技能，从 10 个主流 Skills 市场/平台自动同步，覆盖核心工具、飞书生态、开发运维、多媒体处理等场景
 
 ---
 
@@ -30,9 +30,10 @@
 
 | 特性 | 说明 |
 |------|------|
-| 🎯 **精选技能** | 48 个高价值技能，按功能分类组织 |
-| 🔥 **Top 10 复刻** | ClawHub 热门榜单一键安装 |
-| 🔄 **自动同步** | 每周一自动更新 Top 10 技能 |
+| 🎯 **精选技能** | 113 个高价值技能，按功能分类组织 |
+| 📡 **多数据源** | 10 个主流 Skills 市场自动同步 |
+| 🔥 **Top Skills** | ClawHub/CocoLoop/Tencent 热门榜单一键安装 |
+| 🔄 **自动同步** | 每周一自动更新 Top Skills |
 | ⚡ **一键安装** | 单行命令安装所有技能 |
 | 📊 **完整性检查** | 自动检测技能完整性并生成报告 |
 | 🔐 **安全审计** | 内置技能安全审计工具 |
@@ -44,7 +45,7 @@
 ### 快速安装（推荐）
 
 ```bash
-# 安装所有 48 个技能
+# 安装所有 113 个技能
 curl -fsSL https://raw.githubusercontent.com/yanjiayi-bd/must-skills/main/install.sh | bash
 ```
 
