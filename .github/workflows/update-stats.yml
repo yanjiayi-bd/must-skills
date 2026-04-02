@@ -1,0 +1,60 @@
+name: Update README Stats
+
+on:
+  schedule:
+    # 每天 00:00 UTC 更新统计
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+jobs:
+  update-stats:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+      
+      - name: Update skills count
+        run: |
+          # Count skills
+          total=$(find . -name "SKILL.md" -not -path "./.git/*" | wc -l)
+          
+          # Update README badge
+          sed -i "s/\[!\[Skills Count\].*/[![Skills Count](https:\/\/img.shields.io\/badge\/skills-${total}-blue)](https:\/\/github.com\/yanjiayi-bd\/must-skills)/" README.md
+          
+          # Count by category
+          echo "📊 Skills by category:" > /tmp/stats.txt
+          for dir in */; do
+            if [ -d "$dir" ] && [ "$dir" != "scripts/" ] && [ "$dir" != ".github/" ]; then
+              count=$(find "$dir" -name "SKILL.md" | wc -l)
+              if [ $count -gt 0 ]; then
+                echo "- ${dir%/}: $count" >> /tmp/stats.txt
+              fi
+            fi
+          done
+          
+          echo ""
+          echo "Total skills: $total"
+          cat /tmp/stats.txt
+      
+      - name: Check for changes
+        id: check
+        run: |
+          if git diff --quiet README.md; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+          fi
+      
+      - name: Commit changes
+        if: steps.check.outputs.changed == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: update skills count badge"
+          git push

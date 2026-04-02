@@ -55,6 +55,15 @@
   "stats": {
     "total_learned": 10,
     "total_updated": 0,
-    "weekly_history": []
+    "weekly_history": [
+      {
+        "week": "2026-W13",
+        "date": "2026-04-02T12:36:27.159167",
+        "new": 0,
+        "updated": 0,
+        "skipped": 10,
+        "skills": []
+      }
+    ]
   }
 }

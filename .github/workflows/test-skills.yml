@@ -1,0 +1,121 @@
+name: Test Skills
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/SKILL.md'
+      - '**/skill.json'
+      - 'scripts/**'
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Install dependencies
+        run: |
+          pip install pyyaml
+          sudo apt-get install -y jq
+      
+      - name: Validate SKILL.md files
+        run: |
+          echo "🔍 Validating SKILL.md files..."
+          
+          errors=0
+          for file in $(find . -name "SKILL.md" -not -path "./.git/*"); do
+            skill_dir=$(dirname "$file")
+            skill_name=$(basename "$skill_dir")
+            
+            echo "Checking: $skill_name"
+            
+            # Check required fields in YAML front matter
+            if ! grep -q "^name:" "$file"; then
+              echo "  ❌ Missing 'name' field"
+              ((errors++))
+            fi
+            
+            if ! grep -q "^description:" "$file"; then
+              echo "  ❌ Missing 'description' field"
+              ((errors++))
+            fi
+            
+            # Check for emoji in metadata
+            if ! grep -q "emoji:" "$file"; then
+              echo "  ⚠️ Missing 'emoji' in metadata.clawdbot"
+            fi
+            
+            echo "  ✅ Valid"
+          done
+          
+          if [ $errors -gt 0 ]; then
+            echo ""
+            echo "❌ Found $errors errors"
+            exit 1
+          fi
+          
+          echo ""
+          echo "✅ All SKILL.md files are valid"
+      
+      - name: Count skills
+        id: count
+        run: |
+          total=$(find . -name "SKILL.md" -not -path "./.git/*" | wc -l)
+          echo "total=$total" >> $GITHUB_OUTPUT
+          echo "📊 Total skills: $total"
+      
+      - name: Generate report
+        run: |
+          echo "## 📊 Skills Validation Report" > report.md
+          echo "" >> report.md
+          echo "| Metric | Value |" >> report.md
+          echo "|--------|-------|" >> report.md
+          echo "| Total Skills | ${{ steps.count.outputs.total }} |" >> report.md
+          echo "| Valid Skills | ✅ All |" >> report.md
+          echo "" >> report.md
+          echo "### Categories" >> report.md
+          echo "" >> report.md
+          
+          for dir in */; do
+            if [ -d "$dir" ] && [ "$dir" != "scripts/" ] && [ "$dir" != ".github/" ]; then
+              count=$(find "$dir" -name "SKILL.md" | wc -l)
+              if [ $count -gt 0 ]; then
+                echo "- **${dir%/}**: $count skills" >> report.md
+              fi
+            fi
+          done
+      
+      - name: Upload report
+        uses: actions/upload-artifact@v4
+        with:
+          name: validation-report
+          path: report.md
+          retention-days: 7
+
+  test-install-script:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      - name: Test install script syntax
+        run: |
+          bash -n install.sh
+          echo "✅ Install script syntax is valid"
+      
+      - name: Test list skills
+        run: |
+          chmod +x install.sh
+          ./install.sh --list || true

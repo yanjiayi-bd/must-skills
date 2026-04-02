@@ -1,158 +1,233 @@
-# Must-Skills for OpenClaw
+# 🦞 Must-Skills for OpenClaw
 
-精选 OpenClaw 高价值技能集合，按功能分类组织，包含 **ClawHub Top 10 热门技能复刻**。
+[![GitHub stars](https://img.shields.io/github/stars/yanjiayi-bd/must-skills?style=social)](https://github.com/yanjiayi-bd/must-skills/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/yanjiayi-bd/must-skills?style=social)](https://github.com/yanjiayi-bd/must-skills/network/members)
+[![GitHub license](https://img.shields.io/github/license/yanjiayi-bd/must-skills)](https://github.com/yanjiayi-bd/must-skills/blob/main/LICENSE)
+[![Skills Count](https://img.shields.io/badge/skills-48-blue)](https://github.com/yanjiayi-bd/must-skills)
+[![Auto Sync](https://img.shields.io/badge/auto--sync-weekly-green)](https://github.com/yanjiayi-bd/must-skills)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-compatible-orange)](https://openclaw.ai)
 
-> 🔄 **自动同步**: 本项目已配置每周自动从 ClawHub 同步 Top 10 技能，详见 [AUTO_SYNC.md](AUTO_SYNC.md)
+> 🎯 **精选 OpenClaw 高价值技能集合** - 包含 48 个技能，覆盖核心工具、飞书生态、开发运维、多媒体处理等场景
 
-## 🔄 自动同步系统
+---
 
-本项目配备了完整的自动化系统：
+## 📑 目录
 
-- ✅ **每周自动学习** ClawHub Top 10 热门技能
-- ✅ **自动安装** 到 OpenClaw 并激活使用
-- ✅ **版本检查** 有更新自动升级
-- ✅ **自动复刻** 到 GitHub 仓库
-- ✅ **生成周报** 学习进度追踪
+- [✨ 特性](#-特性)
+- [🚀 一键安装](#-一键安装)
+- [🔥 ClawHub Top 10 热门技能](#-clawhub-top-10-热门技能)
+- [📊 完整技能列表](#-完整技能列表)
+- [📁 目录结构](#-目录结构)
+- [🎯 使用场景](#-使用场景)
+- [🔧 配置指南](#-配置指南)
+- [🔄 自动同步系统](#-自动同步系统)
+- [🤝 贡献指南](#-贡献指南)
+- [📄 许可证](#-许可证)
+
+---
+
+## ✨ 特性
+
+| 特性 | 说明 |
+|------|------|
+| 🎯 **精选技能** | 48 个高价值技能，按功能分类组织 |
+| 🔥 **Top 10 复刻** | ClawHub 热门榜单一键安装 |
+| 🔄 **自动同步** | 每周一自动更新 Top 10 技能 |
+| ⚡ **一键安装** | 单行命令安装所有技能 |
+| 📊 **完整性检查** | 自动检测技能完整性并生成报告 |
+| 🔐 **安全审计** | 内置技能安全审计工具 |
+
+---
+
+## 🚀 一键安装
+
+### 快速安装（推荐）
 
 ```bash
-# 一键启动自动同步系统
-./scripts/setup.sh
-
-# 手动运行同步
-python3 scripts/clawhub_sync.py
-
-# 查看追踪状态
-cat .skill-track.json | jq '.stats'
+# 安装所有 48 个技能
+curl -fsSL https://raw.githubusercontent.com/yanjiayi-bd/must-skills/main/install.sh | bash
 ```
 
-**定时任务**:
-- 每周一 2:00 AM - 自动同步技能
-- 每周日 10:00 AM - 生成学习周报
+### 仅安装 Top 10 热门技能
 
-## 🔥 ClawHub Top 10 热门技能
+```bash
+# 安装 ClawHub Top 10
+curl -fsSL https://raw.githubusercontent.com/yanjiayi-bd/must-skills/main/install.sh | bash -s -- --top10
+```
+
+### 手动安装
+
+```bash
+# 克隆仓库
+git clone https://github.com/yanjiayi-bd/must-skills.git
+cd must-skills
+
+# 安装单个技能
+openclaw skills install ./core/ontology
+
+# 批量安装
+for dir in */*/; do openclaw skills install "./$dir" 2>/dev/null; done
+```
+
+---
 
 ## 🔥 ClawHub Top 10 热门技能
 
 > 复刻自 [ClawHub](https://clawhub.ai) 官方热门榜单，按下载量排序
 
-| 排名 | 技能 | 分类 | 描述 | 作者来源 |
-|-----|------|------|------|---------|
-| 1 | **gog** | productivity | Google Workspace 命令行工具 (Gmail/日历/云端硬盘/通讯录/表格/文档) | Peter Steinberger |
-| 2 | **self-improving-agent** | core | 记录学习心得、错误与修正，推动持续改进 | pskoett |
-| 3 | **tavily-search** | productivity | 通过 Tavily API 实现 AI 优化的网络搜索，精准无广告 | arun-8687 |
-| 4 | **ontology** | core | 为结构化智能体记忆与可组合技能构建的类型化知识图谱 | oswalpalash |
-| 5 | **find-skills** | core | 帮助用户发现并安装 skills 的元技能 | JimLiuxinghai |
-| 6 | **summarize** | productivity | 汇总网址或文件（网页、PDF、图片、音频、YouTube 视频） | Peter Steinberger |
-| 7 | **github** | devops | 使用 `gh` CLI 与 GitHub 交互 | Peter Steinberger |
-| 8 | **sonoscli** | media | 控制 Sonos 音箱 | Peter Steinberger |
-| 9 | **weather** | utils | 获取实时天气与预报（无需 API 密钥） | Peter Steinberger |
-| 10 | **proactive-agent** | core | 将 AI 从任务执行者转变为能预见需求的主动伙伴 | halthelobster |
-| 11 | **api-gateway** | devops | 通过托管的 OAuth 连接 100+ API | byungkyu |
+| # | 技能 | 分类 | 描述 | 安装 |
+|---|------|------|------|------|
+| 1 | 🥇 **gog** | productivity | Google Workspace 命令行工具 (Gmail/日历/云端硬盘) | `openclaw skills install gog` |
+| 2 | 🥈 **self-improving-agent** | core | 自我进化代理，记录学习心得与持续改进 | `openclaw skills install self-improving-agent` |
+| 3 | 🥉 **tavily-search** | productivity | AI 优化的网络搜索，精准无广告 | `openclaw skills install tavily-search` |
+| 4 | **ontology** | core | 类型化知识图谱，结构化智能体记忆 | `openclaw skills install ontology` |
+| 5 | **find-skills** | core | 技能发现元技能，智能推荐安装 | `openclaw skills install find-skills` |
+| 6 | **summarize** | productivity | 多格式内容总结（网页/PDF/视频） | `openclaw skills install summarize` |
+| 7 | **github** | devops | GitHub CLI 交互，PR/Issue 管理 | `openclaw skills install github` |
+| 8 | **sonoscli** | media | Sonos 音箱控制 | `openclaw skills install sonoscli` |
+| 9 | **weather** | utils | 实时天气查询，无需 API 密钥 | `openclaw skills install weather` |
+| 10 | **proactive-agent** | core | 主动式 AI 代理，预见需求 | `openclaw skills install proactive-agent` |
+
+---
+
+## 📊 完整技能列表
+
+### 🧠 核心工具 (core)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| self-improving-agent | 自我改进代理，持续学习优化 | ⭐ Top 10 |
+| ontology | 知识图谱构建 | ⭐ Top 10 |
+| find-skills | 技能发现与推荐 | ⭐ Top 10 |
+| proactive-agent | 主动式 AI 代理 | ⭐ Top 10 |
+| skill-auditor | 技能安全审计 | ✅ 完整 |
+| skill-evaluator | 技能效果评估 | ✅ 完整 |
+| openclaw-evaluator | OpenClaw 系统评估 | ✅ 完整 |
+
+### 🛠 生产力工具 (productivity)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| gog | Google Workspace CLI | ⭐ Top 10 |
+| tavily-search | AI 网络搜索 | ⭐ Top 10 |
+| summarize | 内容总结工具 | ⭐ Top 10 |
+| notion | Notion 笔记集成 | ✅ 可用 |
+| obsidian | Obsidian 笔记集成 | ✅ 可用 |
+| nano-pdf | PDF 处理工具 | ✅ 可用 |
+| task-planner | 任务规划器 | ✅ 可用 |
+| doc-generator | 文档生成器 | ✅ 可用 |
+| file-manager | 文件管理器 | ✅ 可用 |
+| memory-manager | 记忆管理 | ✅ 可用 |
+| web-search | 网页搜索 | ✅ 可用 |
+
+### 🔧 开发运维 (devops)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| github | GitHub CLI 交互 | ⭐ Top 10 |
+| api-gateway | API 网关 (100+ API) | ⭐ Top 10 |
+| 1password | 密码管理器集成 | ✅ 可用 |
+| code-reviewer | 代码审查助手 | ✅ 可用 |
+| git-helper | Git 操作辅助 | ✅ 可用 |
+| api-tester | API 接口测试 | ✅ 可用 |
+| healthcheck | 系统健康检查 | ✅ 可用 |
+| log-analyzer | 日志分析工具 | ✅ 可用 |
+| github-assistant | GitHub 自动化助手 | ✅ 可用 |
+| auto-updater | 自动更新工具 | ✅ 可用 |
+
+### 📱 飞书生态 (feishu)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| doc | 飞书云文档协作 | ✅ 完整 |
+| drive | 飞书云盘文件操作 | ✅ 完整 |
+| wiki | 飞书知识库管理 | ✅ 完整 |
+| perm | 飞书权限与安全控制 | ✅ 完整 |
+
+### 🎬 多媒体处理 (media)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| sonoscli | Sonos 音箱控制 | ⭐ Top 10 |
+| whisper | 语音转文字 | ✅ 可用 |
+| media-creator | 多媒体创作工具 | ✅ 可用 |
+| youtube-watcher | YouTube 监控 | ✅ 可用 |
+| nano-banana-pro | AI 图像生成 | ✅ 可用 |
+| video-frames | 视频转图片 | ✅ 可用 |
+
+### 🎓 教育学习 (education)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| ai-learning-roadmap | AI 学习路径规划 | ✅ 可用 |
+| history-courseware | 历史课件生成 | ✅ 可用 |
+
+### 💰 金融理财 (finance)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| polymarket | 预测市场数据 | ✅ 可用 |
+
+### 📱 社交媒体 (social)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| xiaohongshu | 小红书内容分析 | ✅ 可用 |
+
+### 📝 内容创作 (content)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| geo-writer | 地理写作助手 | ✅ 可用 |
+| humanizer | 文本人性化工具 | ✅ 可用 |
+
+### 🛠 基础工具 (utils)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| weather | 天气查询 | ⭐ Top 10 |
+| skill-creator | 技能创建器 | ✅ 完整 |
+
+### 💻 开发工具 (dev)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| frontend-design | 前端设计助手 | ✅ 可用 |
+
+### 📊 数据处理 (data)
+
+| 技能 | 描述 | 状态 |
+|------|------|------|
+| map-visualization | 地图可视化 | ✅ 可用 |
+
+---
 
 ## 📁 目录结构
 
 ```
 must-skills/
-├── README.md
-├── core/                    # 核心评估工具 + 元技能
-│   ├── skill-auditor/       # 技能合规性审计
-│   ├── skill-evaluator/     # 技能效果评估
-│   ├── openclaw-evaluator/  # OpenClaw 系统评估
-│   ├── self-improving-agent/# ⭐ 自我改进代理
-│   ├── ontology/            # ⭐ 知识图谱
-│   ├── find-skills/         # ⭐ 技能发现
-│   └── proactive-agent/     # ⭐ 主动式代理
-├── feishu/                  # 飞书生态集成
-│   ├── doc/                 # 飞书云文档协作
-│   ├── drive/               # 飞书云盘文件操作
-│   ├── wiki/                # 飞书知识库管理
-│   └── perm/                # 飞书权限与安全控制
-├── devops/                  # 开发运维
-│   ├── github/              # ⭐ GitHub CLI 交互
-│   ├── api-gateway/         # ⭐ API 网关
-│   ├── github-assistant/    # GitHub 自动化助手
-│   ├── git-helper/          # Git 操作辅助
-│   ├── code-reviewer/       # 代码审查
-│   ├── api-tester/          # API 接口测试
-│   ├── log-analyzer/        # 日志分析
-│   ├── healthcheck/         # 系统健康检查
-│   └── 1password/           # 1Password 凭证管理
-├── media/                   # 多媒体处理
-│   ├── sonoscli/            # ⭐ Sonos 音箱控制
-│   ├── nano-banana-pro/     # AI 图像生成
-│   └── video-frames/        # 视频转图片
-├── productivity/            # 生产力工具
-│   ├── gog/                 # ⭐ Google Workspace CLI
-│   ├── tavily-search/       # ⭐ AI 网络搜索
-│   ├── summarize/           # ⭐ 内容总结
-│   ├── task-planner/        # 任务规划器
-│   ├── memory-manager/      # 记忆管理
-│   ├── doc-generator/       # 文档生成器
-│   ├── file-manager/        # 文件管理
-│   └── web-search/          # 网页搜索
-└── utils/                   # 基础工具
-    ├── skill-creator/       # 技能创建器
-    └── weather/             # ⭐ 天气查询
+├── install.sh              # ⚡ 一键安装脚本
+├── README.md               # 📖 项目文档
+├── INTEGRITY_REPORT.md     # 📊 完整性检查报告
+├── AUTO_SYNC.md            # 🔄 自动同步文档
+├── scripts/                # 🔧 自动化脚本
+│   ├── clawhub_sync.py     # 同步管理器
+│   └── clawhub-sync.sh     # Shell 版本
+├── core/                   # 🧠 核心工具 (7)
+├── productivity/           # 🛠 生产力工具 (11)
+├── devops/                 # 🔧 开发运维 (10)
+├── feishu/                 # 📱 飞书生态 (4)
+├── media/                  # 🎬 多媒体处理 (6)
+├── education/              # 🎓 教育学习 (2)
+├── finance/                # 💰 金融理财 (1)
+├── social/                 # 📱 社交媒体 (1)
+├── content/                # 📝 内容创作 (2)
+├── utils/                  # 🛠 基础工具 (2)
+├── dev/                    # 💻 开发工具 (1)
+└── data/                   # 📊 数据处理 (1)
 ```
 
-## 📊 技能统计
-
-| 分类 | 技能数 | 热门技能 |
-|------|--------|---------|
-| core | 7 | self-improving-agent, ontology, find-skills, proactive-agent |
-| feishu | 4 | doc, drive, wiki, perm |
-| devops | 9 | github, api-gateway |
-| media | 3 | sonoscli |
-| productivity | 8 | gog, tavily-search, summarize |
-| utils | 2 | weather |
-
-**总计: 33 个技能**
-
-## 🚀 快速开始
-
-### 安装 Top 10 热门技能
-
-```bash
-# 一键安装所有热门技能
-for skill in gog self-improving-agent tavily-search ontology find-skills summarize github sonoscli weather proactive-agent api-gateway; do
-  openclaw skills install ./must-skills/*/$skill 2>/dev/null || openclaw skills install ./must-skills/*/*/$skill 2>/dev/null
-done
-```
-
-### 分类批量安装
-
-```bash
-# 安装核心工具
-for skill in must-skills/core/*/; do
-  openclaw skills install "$skill"
-done
-
-# 安装生产力工具
-for skill in must-skills/productivity/*/; do
-  openclaw skills install "$skill"
-done
-```
-
-### 使用示例
-
-```bash
-# Top 1: Google Workspace
-gog gmail list --limit 10
-gog calendar add "Meeting" --start "14:00"
-
-# Top 3: AI 搜索
-tavily-search --query "OpenClaw 最新动态" --depth advanced
-
-# Top 6: 内容总结
-summarize --source "https://example.com/article" --length medium
-
-# Top 7: GitHub
-github pr list
-github issue create --title "Bug" --label bug
-
-# Top 9: 天气
-weather --location "北京" --days 3
-```
+---
 
 ## 🎯 使用场景
 
@@ -160,76 +235,160 @@ weather --location "北京" --days 3
 
 ```bash
 # 搜索资料 → 总结内容 → 创建文档 → 发送邮件
-tavily-search --query "AI 行业趋势 2025" | \
-summarize --length long | \
-gog docs create --title "AI趋势报告" | \
-gog gmail send --to "boss@company.com" --subject "本周报告"
+openclaw run tavily-search --query "AI 行业趋势 2025" | \
+openclaw run summarize --length long | \
+openclaw run gog docs create --title "AI趋势报告" | \
+openclaw run gog gmail send --to "boss@company.com"
 ```
 
 ### 场景 2: 开发工作流
 
 ```bash
 # 代码审查 → 创建 PR → 运行测试
-code-reviewer --path ./src | \
-github pr create --title "Feature: xxx" | \
-api-tester --run
+openclaw run code-reviewer --path ./src | \
+openclaw run github pr create --title "Feature: xxx" | \
+openclaw run api-tester --run
 ```
 
 ### 场景 3: 智能家居
 
 ```bash
-# 天气查询 → 调整音箱 → 发送提醒
-weather --location "上海" | \
-sonoscli --room "客厅" --action play --playlist "轻音乐"
+# 天气查询 → 调整音箱
+openclaw run weather --location "上海" | \
+openclaw run sonoscli --room "客厅" --playlist "轻音乐"
 ```
+
+### 场景 4: 飞书协作
+
+```bash
+# 创建文档 → 同步到知识库 → 分享给团队
+openclaw run feishu/doc create --title "项目方案" | \
+openclaw run feishu/wiki add --space "产品文档" | \
+openclaw run feishu/perm share --users "team@company.com"
+```
+
+---
 
 ## 🔧 配置指南
 
 ### Google Workspace (gog)
+
 ```bash
-# 需要配置 Google OAuth 凭证
 gcloud auth application-default login
 ```
 
 ### Tavily Search
+
 ```bash
-export TAVILY_API_KEY="your-api-key"
+export TAVILY_API_KEY="tvly-xxxxx"
 ```
 
 ### GitHub
+
 ```bash
 gh auth login
 ```
 
 ### Sonos
+
 ```bash
-# 自动发现局域网内 Sonos 设备
 sonoscli discover
 ```
 
-## 🤝 贡献
+### 飞书
 
-欢迎贡献新的技能！请按功能分类放置在对应目录。
+在 `openclaw.json` 中配置：
+
+```json
+{
+  "channels": {
+    "feishu": {
+      "appId": "cli_xxx",
+      "appSecret": "xxx"
+    }
+  }
+}
+```
+
+---
+
+## 🔄 自动同步系统
+
+本项目配备完整的自动化系统：
+
+| 功能 | 说明 | 调度时间 |
+|------|------|---------|
+| 技能同步 | 从 ClawHub 同步 Top 10 | 每周一 09:00 |
+| 完整性检查 | 检测技能完整性 | 每次同步时 |
+| 版本追踪 | 记录技能版本变化 | 实时 |
+| GitHub 推送 | 自动提交变更 | 每次同步后 |
 
 ```bash
-# 提交新技能
-git checkout -b feature/my-skill
-git add must-skills/category/my-skill/
-git commit -m "feat(category): add my-skill"
-git push origin feature/my-skill
+# 手动触发同步
+python3 scripts/clawhub_sync.py
+
+# 查看追踪状态
+cat .skill-track.json | jq '.stats'
+
+# 查看完整性报告
+cat INTEGRITY_REPORT.md
 ```
+
+---
+
+## 🤝 贡献指南
+
+欢迎贡献新技能！
+
+### 添加新技能
+
+```bash
+# 1. Fork 仓库
+git clone https://github.com/YOUR_USERNAME/must-skills.git
+
+# 2. 创建技能目录
+mkdir -p category/my-skill
+
+# 3. 添加技能文件
+# - SKILL.md (必需)
+# - skill.json (可选)
+# - prompt.md (可选)
+
+# 4. 提交 PR
+git add category/my-skill/
+git commit -m "feat: add my-skill"
+git push origin main
+```
+
+### 技能规范
+
+1. `SKILL.md` 必须包含 `metadata.clawdbot.emoji`
+2. 复刻技能必须标注原始作者
+3. Top 10 技能应有完整的 inputs/outputs 定义
+4. `prompt.md` 应包含详细的使用说明
+
+---
 
 ## 📄 许可证
 
-MIT License
+[MIT License](LICENSE)
+
+---
 
 ## 🙏 致谢
 
 - [ClawHub](https://clawhub.ai) - 官方技能市场
-- [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills) - 社区技能索引
-- OpenClaw 创始人 Peter Steinberger 及所有技能作者
+- [OpenClaw](https://openclaw.ai) - AI Agent 框架
+- 所有技能原作者
 
 ---
 
-**维护者**: yanjiayi-bd  
-**最后更新**: 2025-01
+<p align="center">
+  <b>⭐ 如果这个项目对你有帮助，请给一个 Star！</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yanjiayi-bd/must-skills">GitHub</a> •
+  <a href="https://github.com/yanjiayi-bd/must-skills/issues">反馈问题</a> •
+  <a href="https://github.com/yanjiayi-bd/must-skills/pulls">提交 PR</a>
+</p>

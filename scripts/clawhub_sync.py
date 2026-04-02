@@ -477,7 +477,7 @@ Integrity Check:
 """
             
             subprocess.run(["git", "commit", "-m", commit_msg], check=True)
-            subprocess.run(["git", "push", "origin", "master"], check=True)
+            subprocess.run(["git", "push", "origin", "main"], check=True)
             
             self.logger.info("✓ 已推送到 GitHub")
             return True
