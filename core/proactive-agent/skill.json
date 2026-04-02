@@ -1,18 +1,30 @@
 {
   "name": "proactive-agent",
   "version": "1.0.0",
-  "description": "Proactive AI - autonomous task execution agent that anticipates user needs",
-  "homepage": "https://clawhub.ai",
-  "author": "halthelobster (cloned by yanjiayi-bd)",
+  "description": "Proactive AI",
+  "author": "halthelobster (synced from clawhub)",
   "license": "MIT",
   "type": "skill",
-  "tags": ["proactive", "autonomous", "agent", "clawhub-top10"],
+  "tags": [
+    "auto-sync",
+    "source-clawhub",
+    "top-skills"
+  ],
   "metadata": {
     "clawdbot": {
-      "emoji": "🤖"
+      "emoji": "🚀"
+    },
+    "source": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai/skills/proactive-agent",
+      "rank": 10,
+      "downloads": 15000,
+      "rating": 4.2
     }
   },
   "entry": {
     "prompt": "prompt.md"
-  }
+  },
+  "inputs": {},
+  "outputs": {}
 }

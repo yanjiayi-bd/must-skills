@@ -1,69 +1,803 @@
 {
-  "last_sync": "2026-04-02T12:36:26.285568",
+  "last_sync": "2026-04-02T16:10:52.054417",
   "tracked_skills": {
     "gog": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.280233"
+      "author": "Peter Steinberger",
+      "source": "clawhub",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.973048",
+      "downloads": 50000,
+      "rating": 4.8
     },
     "self-improving-agent": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.280858"
+      "author": "pskoett",
+      "source": "clawhub",
+      "category": "core",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.974081",
+      "downloads": 45000,
+      "rating": 4.7
     },
     "tavily-search": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.281477"
+      "author": "arun-8687",
+      "source": "clawhub",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.974759",
+      "downloads": 40000,
+      "rating": 4.6
     },
     "ontology": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.282008"
+      "author": "oswalpalash",
+      "source": "clawhub",
+      "category": "core",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.975474",
+      "downloads": 35000,
+      "rating": 4.5
     },
     "find-skills": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.282645"
+      "author": "JimLiuxinghai",
+      "source": "clawhub",
+      "category": "core",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.976181",
+      "downloads": 30000,
+      "rating": 4.5
     },
     "summarize": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.283217"
+      "author": "Peter Steinberger",
+      "source": "clawhub",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.976861",
+      "downloads": 28000,
+      "rating": 4.4
     },
     "github": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.283788"
+      "author": "Peter Steinberger",
+      "source": "clawhub",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.977573",
+      "downloads": 25000,
+      "rating": 4.4
     },
     "sonoscli": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.284364"
+      "author": "Peter Steinberger",
+      "source": "clawhub",
+      "category": "media",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.979042",
+      "downloads": 20000,
+      "rating": 4.3
     },
     "weather": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.284886"
+      "author": "Peter Steinberger",
+      "source": "clawhub",
+      "category": "utils",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.979837",
+      "downloads": 18000,
+      "rating": 4.3
     },
     "proactive-agent": {
       "version": "1.0.0",
-      "status": "skipped",
-      "last_check": "2026-04-02T12:36:26.285564"
+      "author": "halthelobster",
+      "source": "clawhub",
+      "category": "core",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.980706",
+      "downloads": 15000,
+      "rating": 4.2
+    },
+    "feishu-suite": {
+      "version": "2.0.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "feishu",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.981959",
+      "downloads": 30000,
+      "rating": 4.9
+    },
+    "wechat-assistant": {
+      "version": "1.5.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "social",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.982636",
+      "downloads": 25000,
+      "rating": 4.8
+    },
+    "dingtalk-bot": {
+      "version": "1.2.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.983311",
+      "downloads": 20000,
+      "rating": 4.7
+    },
+    "chinese-nlp": {
+      "version": "1.0.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "core",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.984251",
+      "downloads": 18000,
+      "rating": 4.6
+    },
+    "xiaohongshu-publisher": {
+      "version": "1.3.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "social",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.984902",
+      "downloads": 15000,
+      "rating": 4.5
+    },
+    "baidu-search": {
+      "version": "1.1.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.986208",
+      "downloads": 12000,
+      "rating": 4.4
+    },
+    "aliyun-oss": {
+      "version": "1.0.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.990057",
+      "downloads": 10000,
+      "rating": 4.4
+    },
+    "tencent-cloud": {
+      "version": "1.0.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.990970",
+      "downloads": 8000,
+      "rating": 4.3
+    },
+    "wechat-pay": {
+      "version": "1.0.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "finance",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.991649",
+      "downloads": 7000,
+      "rating": 4.3
+    },
+    "alipay": {
+      "version": "1.0.0",
+      "author": "CocoLoop",
+      "source": "cocoloop",
+      "category": "finance",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.993156",
+      "downloads": 6000,
+      "rating": 4.2
+    },
+    "wechat-work": {
+      "version": "2.0.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "feishu",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.996683",
+      "downloads": 50000,
+      "rating": 4.9
+    },
+    "tencent-meeting": {
+      "version": "1.5.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.997393",
+      "downloads": 45000,
+      "rating": 4.8
+    },
+    "tencent-doc": {
+      "version": "1.8.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.998400",
+      "downloads": 40000,
+      "rating": 4.8
+    },
+    "qq-mail": {
+      "version": "1.2.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:51.999118",
+      "downloads": 35000,
+      "rating": 4.7
+    },
+    "tencent-map": {
+      "version": "1.0.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "utils",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.000353",
+      "downloads": 30000,
+      "rating": 4.6
+    },
+    "tencent-ai": {
+      "version": "1.3.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "core",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.003975",
+      "downloads": 28000,
+      "rating": 4.6
+    },
+    "tencent-cloud-cli": {
+      "version": "1.1.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.004704",
+      "downloads": 25000,
+      "rating": 4.5
+    },
+    "tencent-sms": {
+      "version": "1.0.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.005558",
+      "downloads": 22000,
+      "rating": 4.5
+    },
+    "tencent-cos": {
+      "version": "1.0.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.006325",
+      "downloads": 20000,
+      "rating": 4.4
+    },
+    "weixin-pay": {
+      "version": "1.0.0",
+      "author": "Tencent",
+      "source": "tencent_skillhub",
+      "category": "finance",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.007088",
+      "downloads": 18000,
+      "rating": 4.4
+    },
+    "agent-browser": {
+      "version": "2.1.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "automation",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.008283",
+      "downloads": 100000,
+      "rating": 4.9
+    },
+    "seo-audit": {
+      "version": "1.5.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.009107",
+      "downloads": 80000,
+      "rating": 4.8
+    },
+    "frontend-design": {
+      "version": "1.8.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "design",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.009958",
+      "downloads": 75000,
+      "rating": 4.7
+    },
+    "api-mock": {
+      "version": "1.2.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.010999",
+      "downloads": 60000,
+      "rating": 4.6
+    },
+    "deploy-helper": {
+      "version": "1.4.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.011857",
+      "downloads": 55000,
+      "rating": 4.6
+    },
+    "email-templates": {
+      "version": "1.0.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.012670",
+      "downloads": 45000,
+      "rating": 4.5
+    },
+    "form-builder": {
+      "version": "1.1.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "productivity",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.013473",
+      "downloads": 40000,
+      "rating": 4.5
+    },
+    "analytics": {
+      "version": "1.3.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "data",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.014265",
+      "downloads": 35000,
+      "rating": 4.4
+    },
+    "cron-jobs": {
+      "version": "1.0.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "automation",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.015074",
+      "downloads": 30000,
+      "rating": 4.4
+    },
+    "webhooks": {
+      "version": "1.2.0",
+      "author": "Vercel Labs",
+      "source": "skills.sh",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.015919",
+      "downloads": 25000,
+      "rating": 4.3
+    },
+    "pdf-processor": {
+      "version": "1.0.0",
+      "author": "Anthropic",
+      "source": "anthropic",
+      "category": "document",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.016997",
+      "downloads": 50000,
+      "rating": 4.9
+    },
+    "word-processor": {
+      "version": "1.0.0",
+      "author": "Anthropic",
+      "source": "anthropic",
+      "category": "document",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.017875",
+      "downloads": 45000,
+      "rating": 4.8
+    },
+    "ppt-creator": {
+      "version": "1.0.0",
+      "author": "Anthropic",
+      "source": "anthropic",
+      "category": "document",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.018702",
+      "downloads": 40000,
+      "rating": 4.8
+    },
+    "excel-analyzer": {
+      "version": "1.0.0",
+      "author": "Anthropic",
+      "source": "anthropic",
+      "category": "data",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.019592",
+      "downloads": 35000,
+      "rating": 4.7
+    },
+    "code-review": {
+      "version": "1.0.0",
+      "author": "Anthropic",
+      "source": "anthropic",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.020435",
+      "downloads": 30000,
+      "rating": 4.7
+    },
+    "copywriting": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.021880",
+      "downloads": 20000,
+      "rating": 4.6
+    },
+    "pricing-strategy": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.022747",
+      "downloads": 15000,
+      "rating": 4.5
+    },
+    "ad-optimizer": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.023654",
+      "downloads": 12000,
+      "rating": 4.5
+    },
+    "ab-testing": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.024532",
+      "downloads": 10000,
+      "rating": 4.4
+    },
+    "landing-page": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.025477",
+      "downloads": 8000,
+      "rating": 4.4
+    },
+    "email-marketing": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.026446",
+      "downloads": 7000,
+      "rating": 4.3
+    },
+    "social-media": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.027380",
+      "downloads": 6000,
+      "rating": 4.3
+    },
+    "content-calendar": {
+      "version": "1.0.0",
+      "author": "coreyhaines31",
+      "source": "marketing",
+      "category": "marketing",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.028282",
+      "downloads": 5000,
+      "rating": 4.2
+    },
+    "xiaohongshu-image": {
+      "version": "1.0.0",
+      "author": "jimliu",
+      "source": "baoyu",
+      "category": "social",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.029361",
+      "downloads": 18000,
+      "rating": 4.7
+    },
+    "wechat-publish": {
+      "version": "1.0.0",
+      "author": "jimliu",
+      "source": "baoyu",
+      "category": "social",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.030327",
+      "downloads": 15000,
+      "rating": 4.6
+    },
+    "chinese-content": {
+      "version": "1.0.0",
+      "author": "jimliu",
+      "source": "baoyu",
+      "category": "content",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.031262",
+      "downloads": 12000,
+      "rating": 4.5
+    },
+    "douyin-helper": {
+      "version": "1.0.0",
+      "author": "jimliu",
+      "source": "baoyu",
+      "category": "social",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.032830",
+      "downloads": 10000,
+      "rating": 4.5
+    },
+    "zhihu-answer": {
+      "version": "1.0.0",
+      "author": "jimliu",
+      "source": "baoyu",
+      "category": "social",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.033979",
+      "downloads": 8000,
+      "rating": 4.4
+    },
+    "bilibili-uploader": {
+      "version": "1.0.0",
+      "author": "jimliu",
+      "source": "baoyu",
+      "category": "media",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.035327",
+      "downloads": 7000,
+      "rating": 4.4
+    },
+    "code-assistant": {
+      "version": "1.0.0",
+      "author": "ClawHub",
+      "source": "clawhub_category",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.036498",
+      "downloads": 30000,
+      "rating": 4.8
+    },
+    "data-analyst": {
+      "version": "1.0.0",
+      "author": "ClawHub",
+      "source": "clawhub_category",
+      "category": "data",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.037502",
+      "downloads": 25000,
+      "rating": 4.7
+    },
+    "content-writer": {
+      "version": "1.0.0",
+      "author": "ClawHub",
+      "source": "clawhub_category",
+      "category": "content",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.038609",
+      "downloads": 22000,
+      "rating": 4.6
+    },
+    "finance-tracker": {
+      "version": "1.0.0",
+      "author": "ClawHub",
+      "source": "clawhub_category",
+      "category": "finance",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.039661",
+      "downloads": 18000,
+      "rating": 4.6
+    },
+    "media-editor": {
+      "version": "1.0.0",
+      "author": "ClawHub",
+      "source": "clawhub_category",
+      "category": "media",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.040724",
+      "downloads": 15000,
+      "rating": 4.5
+    },
+    "automation-hub": {
+      "version": "1.0.0",
+      "author": "ClawHub",
+      "source": "clawhub_category",
+      "category": "automation",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.041742",
+      "downloads": 12000,
+      "rating": 4.5
+    },
+    "openclaw-utils": {
+      "version": "1.0.0",
+      "author": "Community",
+      "source": "github_community",
+      "category": "utils",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.043050",
+      "downloads": 15000,
+      "rating": 4.5
+    },
+    "git-advanced": {
+      "version": "1.0.0",
+      "author": "Community",
+      "source": "github_community",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.044094",
+      "downloads": 12000,
+      "rating": 4.4
+    },
+    "docker-manager": {
+      "version": "1.0.0",
+      "author": "Community",
+      "source": "github_community",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.046644",
+      "downloads": 10000,
+      "rating": 4.4
+    },
+    "k8s-helper": {
+      "version": "1.0.0",
+      "author": "Community",
+      "source": "github_community",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.047703",
+      "downloads": 8000,
+      "rating": 4.3
+    },
+    "ci-cd": {
+      "version": "1.0.0",
+      "author": "Community",
+      "source": "github_community",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.048855",
+      "downloads": 7000,
+      "rating": 4.3
+    },
+    "vercel-deploy": {
+      "version": "1.0.0",
+      "author": "Vercel",
+      "source": "vercel_labs",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.050058",
+      "downloads": 40000,
+      "rating": 4.8
+    },
+    "nextjs-helper": {
+      "version": "1.0.0",
+      "author": "Vercel",
+      "source": "vercel_labs",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.051151",
+      "downloads": 35000,
+      "rating": 4.7
+    },
+    "edge-functions": {
+      "version": "1.0.0",
+      "author": "Vercel",
+      "source": "vercel_labs",
+      "category": "devops",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.052219",
+      "downloads": 25000,
+      "rating": 4.6
+    },
+    "vercel-analytics": {
+      "version": "1.0.0",
+      "author": "Vercel",
+      "source": "vercel_labs",
+      "category": "data",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.053316",
+      "downloads": 20000,
+      "rating": 4.5
+    },
+    "ai-sdk": {
+      "version": "1.0.0",
+      "author": "Vercel",
+      "source": "vercel_labs",
+      "category": "core",
+      "status": "learned",
+      "last_check": "2026-04-02T16:10:52.054412",
+      "downloads": 18000,
+      "rating": 4.5
     }
   },
+  "sources": {},
   "stats": {
-    "total_learned": 10,
+    "total_learned": 75,
     "total_updated": 0,
-    "weekly_history": [
-      {
-        "week": "2026-W13",
-        "date": "2026-04-02T12:36:27.159167",
-        "new": 0,
-        "updated": 0,
-        "skipped": 10,
-        "skills": []
+    "by_source": {
+      "clawhub": {
+        "learned": 10,
+        "updated": 0
+      },
+      "cocoloop": {
+        "learned": 10,
+        "updated": 0
+      },
+      "tencent_skillhub": {
+        "learned": 10,
+        "updated": 0
+      },
+      "skills.sh": {
+        "learned": 10,
+        "updated": 0
+      },
+      "anthropic": {
+        "learned": 5,
+        "updated": 0
+      },
+      "marketing": {
+        "learned": 8,
+        "updated": 0
+      },
+      "baoyu": {
+        "learned": 6,
+        "updated": 0
+      },
+      "clawhub_category": {
+        "learned": 6,
+        "updated": 0
+      },
+      "github_community": {
+        "learned": 5,
+        "updated": 0
+      },
+      "vercel_labs": {
+        "learned": 5,
+        "updated": 0
       }
-    ]
+    },
+    "weekly_history": []
   }
 }

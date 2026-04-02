@@ -1,0 +1,30 @@
+{
+  "name": "tencent-cloud-cli",
+  "version": "1.1.0",
+  "description": "腾讯云 CLI",
+  "author": "Tencent (synced from tencent_skillhub)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-tencent_skillhub",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "☁️"
+    },
+    "source": {
+      "name": "Tencent SkillHub",
+      "url": "https://skillhub.tencent.com/skills/tencent-cloud-cli",
+      "rank": 7,
+      "downloads": 25000,
+      "rating": 4.5
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

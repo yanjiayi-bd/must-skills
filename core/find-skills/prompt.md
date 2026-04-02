@@ -1,98 +1,38 @@
-# Find Skills
+# find-skills
 
-Skill discovery and management tool for OpenClaw. Acts as a package manager for skills - search, install, update from ClawHub and GitHub.
+> 来源: ClawHub
+> 排名: #5
+> 下载量: 30,000
+> 评分: 4.5/5.0
 
-## Installation
+## 描述
 
-```bash
-# Install the skills CLI globally
-npm install -g skills
+Skill discovery
 
-# Or use via npx (no install required)
-npx skills <command>
-```
+## 功能
 
-## Commands
+此技能自动从 ClawHub 同步。
 
-### Search Skills
-```bash
-# Search for skills by keyword
-npx skills find "web search"
-npx skills find "github"
-
-# Search with filters
-npx skills find "productivity" --sort downloads
-```
-
-### Install Skills
-```bash
-# Install from ClawHub
-npx skills add <skill-slug>
-npx skills add tavily-search
-
-# Install from GitHub URL
-npx skills add https://github.com/author/skill-repo
-
-# Install with confirmation (safer)
-npx skills add <skill> --no-y
-
-# Install multiple skills
-npx skills add skill1 skill2 skill3
-```
-
-### Check for Updates
-```bash
-# Check which skills have updates
-npx skills check
-
-# Update all skills
-npx skills update
-
-# Update specific skill
-npx skills update <skill-name>
-```
-
-### List Installed Skills
-```bash
-# Show all installed skills
-npx skills list
-
-# Show with details
-npx skills list --verbose
-```
-
-## Security Best Practices
-
-⚠️ **Important Safety Tips:**
-
-1. **Review before install**: Check skill source, author reputation, and GitHub stars
-2. **Avoid silent install**: Use `--no-y` flag to review what will be installed
-3. **Audit regularly**: Run `npx skills list` and remove unused skills
-4. **Prefer verified skills**: Choose skills with high downloads and "Benign" security rating
-5. **Isolate environment**: Use Docker or VM for testing unknown skills
-
-## Data (ClawHub Rank #5)
-
-- **Deployments**: 87.6k+
-- **GitHub Stars**: 398
-- **Active Users**: 837
-- **Security**: Passed VirusTotal scan (Benign)
-
-## Integration with OpenClaw
-
-After installing skills via `find-skills`, activate them in OpenClaw:
+## 安装
 
 ```bash
-# Install via find-skills
-npx skills add self-improving-agent
-
-# Then activate in OpenClaw
-openclaw skills install ./path/to/self-improving-agent
+npx clawhub install find-skills
 ```
 
-## Tips
+## 使用示例
 
-- Use natural language: "Find me a skill for PR review"
-- Skills are categorized: Web Development, DevOps, Productivity, Media, etc.
-- Check `awesome-openclaw-skills` repository for curated lists
-- Most popular skills: `self-improving-agent`, `tavily-search`, `gog`, `github`
+```bash
+# 基本用法
+openclaw run find-skills --help
+```
+
+## 来源信息
+
+- **数据源**: ClawHub
+- **原始作者**: JimLiuxinghai
+- **同步时间**: 2026-04-02 16:10:51
+- **原始链接**: https://clawhub.ai/skills/find-skills
+
+---
+
+*此技能由 Multi-Source Skills Auto Sync 系统自动同步*

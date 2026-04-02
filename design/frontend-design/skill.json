@@ -1,0 +1,30 @@
+{
+  "name": "frontend-design",
+  "version": "1.8.0",
+  "description": "AI 设计优化",
+  "author": "Vercel Labs (synced from skills.sh)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-skills.sh",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🎨"
+    },
+    "source": {
+      "name": "skills.sh",
+      "url": "https://skills.sh/frontend-design",
+      "rank": 3,
+      "downloads": 75000,
+      "rating": 4.7
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

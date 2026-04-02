@@ -1,30 +1,30 @@
 {
   "name": "gog",
   "version": "1.0.0",
-  "description": "Google Workspace CLI for Gmail, Calendar, Drive, Contacts, Sheets, and Docs.",
-  "homepage": "https://gogcli.sh",
-  "author": "Peter Steinberger (cloned by yanjiayi-bd)",
+  "description": "Google Workspace CLI",
+  "author": "Peter Steinberger (synced from clawhub)",
   "license": "MIT",
   "type": "skill",
-  "tags": ["google", "workspace", "gmail", "calendar", "drive", "cli", "clawhub-top10"],
+  "tags": [
+    "auto-sync",
+    "source-clawhub",
+    "top-skills"
+  ],
   "metadata": {
     "clawdbot": {
-      "emoji": "🎮",
-      "requires": {
-        "bins": ["gog"]
-      },
-      "install": [
-        {
-          "id": "brew",
-          "kind": "brew",
-          "formula": "steipete/tap/gogcli",
-          "bins": ["gog"],
-          "label": "Install gog (brew)"
-        }
-      ]
+      "emoji": "📧"
+    },
+    "source": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai/skills/gog",
+      "rank": 1,
+      "downloads": 50000,
+      "rating": 4.8
     }
   },
   "entry": {
     "prompt": "prompt.md"
-  }
+  },
+  "inputs": {},
+  "outputs": {}
 }

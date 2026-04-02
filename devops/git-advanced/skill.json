@@ -1,0 +1,30 @@
+{
+  "name": "git-advanced",
+  "version": "1.0.0",
+  "description": "Git 高级操作",
+  "author": "Community (synced from github_community)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-github_community",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📚"
+    },
+    "source": {
+      "name": "GitHub Community",
+      "url": "https://github.com/openclaw-community/skills/git-advanced",
+      "rank": 2,
+      "downloads": 12000,
+      "rating": 4.4
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "chinese-nlp",
+  "version": "1.0.0",
+  "description": "中文 NLP 处理",
+  "author": "CocoLoop (synced from cocoloop)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-cocoloop",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🇨🇳"
+    },
+    "source": {
+      "name": "CocoLoop",
+      "url": "https://hub.cocoloop.cn/skills/chinese-nlp",
+      "rank": 4,
+      "downloads": 18000,
+      "rating": 4.6
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

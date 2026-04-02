@@ -1,17 +1,30 @@
 {
   "name": "github",
   "version": "1.0.0",
-  "description": "Interact with GitHub using the `gh` CLI. Use `gh issue`, `gh pr`, `gh run`, and `gh api` for issues, PRs, CI runs, and advanced queries.",
-  "author": "Peter Steinberger (cloned by yanjiayi-bd)",
+  "description": "GitHub CLI",
+  "author": "Peter Steinberger (synced from clawhub)",
   "license": "MIT",
   "type": "skill",
-  "tags": ["github", "git", "cli", "devops", "clawhub-top10"],
+  "tags": [
+    "auto-sync",
+    "source-clawhub",
+    "top-skills"
+  ],
   "metadata": {
     "clawdbot": {
       "emoji": "🐙"
+    },
+    "source": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai/skills/github",
+      "rank": 7,
+      "downloads": 25000,
+      "rating": 4.4
     }
   },
   "entry": {
     "prompt": "prompt.md"
-  }
+  },
+  "inputs": {},
+  "outputs": {}
 }

@@ -1,0 +1,30 @@
+{
+  "name": "cron-jobs",
+  "version": "1.0.0",
+  "description": "定时任务",
+  "author": "Vercel Labs (synced from skills.sh)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-skills.sh",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "⏰"
+    },
+    "source": {
+      "name": "skills.sh",
+      "url": "https://skills.sh/cron-jobs",
+      "rank": 9,
+      "downloads": 30000,
+      "rating": 4.4
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "ai-sdk",
+  "version": "1.0.0",
+  "description": "AI SDK",
+  "author": "Vercel (synced from vercel_labs)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-vercel_labs",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🤖"
+    },
+    "source": {
+      "name": "Vercel Labs",
+      "url": "https://github.com/vercel-labs/skills/ai-sdk",
+      "rank": 5,
+      "downloads": 18000,
+      "rating": 4.5
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

@@ -1,0 +1,30 @@
+{
+  "name": "email-marketing",
+  "version": "1.0.0",
+  "description": "邮件营销",
+  "author": "coreyhaines31 (synced from marketing)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-marketing",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📧"
+    },
+    "source": {
+      "name": "Marketing Skills",
+      "url": "https://github.com/coreyhaines31/marketingSkills/email-marketing",
+      "rank": 6,
+      "downloads": 7000,
+      "rating": 4.3
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

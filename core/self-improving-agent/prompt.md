@@ -1,105 +1,38 @@
-# Self-Improvement Skill
+# self-improving-agent
 
-Log learnings and errors to markdown files for continuous improvement. Coding agents can later process these into fixes, and important learnings get promoted to project memory.
+> 来源: ClawHub
+> 排名: #2
+> 下载量: 45,000
+> 评分: 4.7/5.0
 
-## Quick Reference
+## 描述
 
-| Situation | Action |
-|-----------|--------|
-| Command/operation fails | Log to `.learnings/ERRORS.md` |
-| User corrects you | Log to `.learnings/LEARNINGS.md` with category `correction` |
-| User wants missing feature | Log to `.learnings/FEATURE_REQUESTS.md` |
-| API/external tool fails | Log to `.learnings/ERRORS.md` with integration details |
-| Knowledge was outdated | Log to `.learnings/LEARNINGS.md` with category `knowledge_gap` |
-| Found better approach | Log to `.learnings/LEARNINGS.md` with category `best_practice` |
+Self-evolution agent
 
-## Setup
+## 功能
+
+此技能自动从 ClawHub 同步。
+
+## 安装
 
 ```bash
-mkdir -p ~/.openclaw/workspace/.learnings
+npx clawhub install self-improving-agent
 ```
 
-Create the log files:
-- `LEARNINGS.md` — corrections, knowledge gaps, best practices
-- `ERRORS.md` — command failures, exceptions
-- `FEATURE_REQUESTS.md` — user-requested capabilities
+## 使用示例
 
-## Logging Format
+```bash
+# 基本用法
+openclaw run self-improving-agent --help
+```
 
-### Learning Entry
+## 来源信息
 
-```markdown
-## [LRN-YYYYMMDD-XXX] category
-**Logged**: ISO-8601 timestamp
-**Priority**: low | medium | high | critical
-**Status**: pending
-**Area**: frontend | backend | infra | tests | docs | config
+- **数据源**: ClawHub
+- **原始作者**: pskoett
+- **同步时间**: 2026-04-02 16:10:51
+- **原始链接**: https://clawhub.ai/skills/self-improving-agent
 
-### Summary
-One-line description of what was learned
-
-### Details
-Full context: what happened, what was wrong, what's correct
-
-### Suggested Action
-Specific fix or improvement to make
-
-### Metadata
-- Source: conversation | error | user_feedback
-- Related Files: path/to/file.ext
-- Tags: tag1, tag2
 ---
-```
 
-### Error Entry
-
-```markdown
-## [ERR-YYYYMMDD-XXX] skill_or_command_name
-**Logged**: ISO-8601 timestamp
-**Priority**: high
-**Status**: pending
-**Area**: frontend | backend | infra | tests | docs | config
-
-### Summary
-Brief description of what failed
-
-### Error
-```
-Actual error message or output
-```
-
-### Context
-- Command/operation attempted
-- Input or parameters used
-- Environment details if relevant
-
-### Suggested Fix
-If identifiable, what might resolve this
-
-### Metadata
-- Reproducible: yes | no | unknown
-- Related Files: path/to/file.ext
----
-```
-
-## ID Generation
-
-Format: `TYPE-YYYYMMDD-XXX`
-- TYPE: `LRN` (learning), `ERR` (error), `FEAT` (feature)
-- YYYYMMDD: Current date
-- XXX: Sequential number (e.g., `001`, `002`)
-
-## Promoting to Project Memory
-
-When a learning is broadly applicable, promote it to:
-- `CLAUDE.md` — Project facts and conventions
-- `AGENTS.md` — Workflows and automation
-- `.github/copilot-instructions.md` — Copilot context
-
-## Best Practices
-
-1. **Log immediately** - context is freshest right after the issue
-2. **Be specific** - future agents need to understand quickly
-3. **Include reproduction steps** - especially for errors
-4. **Suggest concrete fixes** - not just "investigate"
-5. **Review regularly** - stale learnings lose value
+*此技能由 Multi-Source Skills Auto Sync 系统自动同步*

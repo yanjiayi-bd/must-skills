@@ -1,17 +1,30 @@
 {
   "name": "ontology",
   "version": "1.0.0",
-  "description": "Typed knowledge graph for structured agent memory and composable skills. Use when creating/querying entities (Person, Project, Task, Event, Document), linking related objects, enforcing constraints, planning multi-step actions as graph transformations, or when skills need to share state.",
-  "author": "oswalpalash (cloned by yanjiayi-bd)",
+  "description": "Knowledge graph",
+  "author": "oswalpalash (synced from clawhub)",
   "license": "MIT",
   "type": "skill",
-  "tags": ["knowledge-graph", "ontology", "memory", "structured", "clawhub-top10"],
+  "tags": [
+    "auto-sync",
+    "source-clawhub",
+    "top-skills"
+  ],
   "metadata": {
     "clawdbot": {
-      "emoji": "🧠"
+      "emoji": "🧩"
+    },
+    "source": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai/skills/ontology",
+      "rank": 4,
+      "downloads": 35000,
+      "rating": 4.5
     }
   },
   "entry": {
     "prompt": "prompt.md"
-  }
+  },
+  "inputs": {},
+  "outputs": {}
 }

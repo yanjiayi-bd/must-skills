@@ -1,0 +1,30 @@
+{
+  "name": "api-mock",
+  "version": "1.2.0",
+  "description": "API Mock 服务",
+  "author": "Vercel Labs (synced from skills.sh)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-skills.sh",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🔧"
+    },
+    "source": {
+      "name": "skills.sh",
+      "url": "https://skills.sh/api-mock",
+      "rank": 4,
+      "downloads": 60000,
+      "rating": 4.6
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

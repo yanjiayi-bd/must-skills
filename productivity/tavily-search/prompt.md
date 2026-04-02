@@ -1,32 +1,38 @@
-# Tavily Search
+# tavily-search
 
-AI-optimized web search using Tavily API. Designed for AI agents - returns clean, relevant content.
+> 来源: ClawHub
+> 排名: #3
+> 下载量: 40,000
+> 评分: 4.6/5.0
 
-## Search
+## 描述
 
-```bash
-node {baseDir}/scripts/search.mjs "query"
-node {baseDir}/scripts/search.mjs "query" -n 10
-node {baseDir}/scripts/search.mjs "query" --deep
-node {baseDir}/scripts/search.mjs "query" --topic news
-```
+AI web search
 
-## Options
+## 功能
 
-- `-n <count>`: Number of results (default: 5, max: 20)
-- `--deep`: Use advanced search for deeper research (slower, more comprehensive)
-- `--topic <topic>`: Search topic - `general` (default) or `news`
-- `--days <n>`: For news topic, limit to last n days
+此技能自动从 ClawHub 同步。
 
-## Extract content from URL
+## 安装
 
 ```bash
-node {baseDir}/scripts/extract.mjs "https://example.com/article"
+npx clawhub install tavily-search
 ```
 
-## Notes
+## 使用示例
 
-- Needs `TAVILY_API_KEY` from https://tavily.com
-- Tavily is optimized for AI - returns clean, relevant snippets
-- Use `--deep` for complex research questions
-- Use `--topic news` for current events
+```bash
+# 基本用法
+openclaw run tavily-search --help
+```
+
+## 来源信息
+
+- **数据源**: ClawHub
+- **原始作者**: arun-8687
+- **同步时间**: 2026-04-02 16:10:51
+- **原始链接**: https://clawhub.ai/skills/tavily-search
+
+---
+
+*此技能由 Multi-Source Skills Auto Sync 系统自动同步*

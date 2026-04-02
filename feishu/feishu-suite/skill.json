@@ -1,0 +1,30 @@
+{
+  "name": "feishu-suite",
+  "version": "2.0.0",
+  "description": "飞书全家桶",
+  "author": "CocoLoop (synced from cocoloop)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-cocoloop",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📱"
+    },
+    "source": {
+      "name": "CocoLoop",
+      "url": "https://hub.cocoloop.cn/skills/feishu-suite",
+      "rank": 1,
+      "downloads": 30000,
+      "rating": 4.9
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

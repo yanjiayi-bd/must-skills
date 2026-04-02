@@ -1,0 +1,30 @@
+{
+  "name": "content-calendar",
+  "version": "1.0.0",
+  "description": "内容日历",
+  "author": "coreyhaines31 (synced from marketing)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-marketing",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📅"
+    },
+    "source": {
+      "name": "Marketing Skills",
+      "url": "https://github.com/coreyhaines31/marketingSkills/content-calendar",
+      "rank": 8,
+      "downloads": 5000,
+      "rating": 4.2
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

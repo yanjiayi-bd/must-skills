@@ -1,0 +1,30 @@
+{
+  "name": "code-assistant",
+  "version": "1.0.0",
+  "description": "代码助手 (开发类 Top 1)",
+  "author": "ClawHub (synced from clawhub_category)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-clawhub_category",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "💻"
+    },
+    "source": {
+      "name": "ClawHub Category Top",
+      "url": "https://clawhub.ai/categories/dev/code-assistant",
+      "rank": 1,
+      "downloads": 30000,
+      "rating": 4.8
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

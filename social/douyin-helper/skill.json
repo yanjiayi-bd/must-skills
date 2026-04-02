@@ -1,0 +1,30 @@
+{
+  "name": "douyin-helper",
+  "version": "1.0.0",
+  "description": "抖音助手",
+  "author": "jimliu (synced from baoyu)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-baoyu",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🎵"
+    },
+    "source": {
+      "name": "Baoyu Skills",
+      "url": "https://github.com/jimliu/baoyu-skills/douyin-helper",
+      "rank": 4,
+      "downloads": 10000,
+      "rating": 4.5
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

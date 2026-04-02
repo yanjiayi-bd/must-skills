@@ -1,0 +1,30 @@
+{
+  "name": "excel-analyzer",
+  "version": "1.0.0",
+  "description": "Excel 分析",
+  "author": "Anthropic (synced from anthropic)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-anthropic",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📈"
+    },
+    "source": {
+      "name": "Anthropic Official",
+      "url": "https://github.com/anthropic/skills/excel-analyzer",
+      "rank": 4,
+      "downloads": 35000,
+      "rating": 4.7
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

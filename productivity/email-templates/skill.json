@@ -1,0 +1,30 @@
+{
+  "name": "email-templates",
+  "version": "1.0.0",
+  "description": "邮件模板",
+  "author": "Vercel Labs (synced from skills.sh)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-skills.sh",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📧"
+    },
+    "source": {
+      "name": "skills.sh",
+      "url": "https://skills.sh/email-templates",
+      "rank": 6,
+      "downloads": 45000,
+      "rating": 4.5
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

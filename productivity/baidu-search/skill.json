@@ -1,0 +1,30 @@
+{
+  "name": "baidu-search",
+  "version": "1.1.0",
+  "description": "百度搜索",
+  "author": "CocoLoop (synced from cocoloop)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-cocoloop",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🔍"
+    },
+    "source": {
+      "name": "CocoLoop",
+      "url": "https://hub.cocoloop.cn/skills/baidu-search",
+      "rank": 6,
+      "downloads": 12000,
+      "rating": 4.4
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

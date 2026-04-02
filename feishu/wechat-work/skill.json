@@ -1,0 +1,30 @@
+{
+  "name": "wechat-work",
+  "version": "2.0.0",
+  "description": "企业微信助手",
+  "author": "Tencent (synced from tencent_skillhub)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-tencent_skillhub",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "💼"
+    },
+    "source": {
+      "name": "Tencent SkillHub",
+      "url": "https://skillhub.tencent.com/skills/wechat-work",
+      "rank": 1,
+      "downloads": 50000,
+      "rating": 4.9
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

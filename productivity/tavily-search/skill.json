@@ -1,23 +1,30 @@
 {
   "name": "tavily-search",
   "version": "1.0.0",
-  "description": "AI-optimized web search via Tavily API. Returns concise, relevant results for AI agents.",
-  "homepage": "https://tavily.com",
-  "author": "arun-8687 (cloned by yanjiayi-bd)",
+  "description": "AI web search",
+  "author": "arun-8687 (synced from clawhub)",
   "license": "MIT",
   "type": "skill",
-  "tags": ["search", "web", "tavily", "ai-search", "research", "clawhub-top10"],
+  "tags": [
+    "auto-sync",
+    "source-clawhub",
+    "top-skills"
+  ],
   "metadata": {
     "clawdbot": {
-      "emoji": "🔍",
-      "requires": {
-        "bins": ["node"],
-        "env": ["TAVILY_API_KEY"]
-      },
-      "primaryEnv": "TAVILY_API_KEY"
+      "emoji": "🔍"
+    },
+    "source": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai/skills/tavily-search",
+      "rank": 3,
+      "downloads": 40000,
+      "rating": 4.6
     }
   },
   "entry": {
     "prompt": "prompt.md"
-  }
+  },
+  "inputs": {},
+  "outputs": {}
 }

@@ -1,0 +1,30 @@
+{
+  "name": "agent-browser",
+  "version": "2.1.0",
+  "description": "浏览器自动化",
+  "author": "Vercel Labs (synced from skills.sh)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-skills.sh",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🌐"
+    },
+    "source": {
+      "name": "skills.sh",
+      "url": "https://skills.sh/agent-browser",
+      "rank": 1,
+      "downloads": 100000,
+      "rating": 4.9
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

@@ -1,42 +1,38 @@
-# GitHub Skill
+# github
 
-Use the `gh` CLI to interact with GitHub. Always specify `--repo owner/repo` when not in a git directory, or use URLs directly.
+> 来源: ClawHub
+> 排名: #7
+> 下载量: 25,000
+> 评分: 4.4/5.0
 
-## Pull Requests
+## 描述
 
-Check CI status on a PR:
-```bash
-gh pr checks 55 --repo owner/repo
-```
+GitHub CLI
 
-List recent workflow runs:
-```bash
-gh run list --repo owner/repo --limit 10
-```
+## 功能
 
-View a run and see which steps failed:
-```bash
-gh run view <run-id> --repo owner/repo
-```
+此技能自动从 ClawHub 同步。
 
-View logs for failed steps only:
-```bash
-gh run view <run-id> --repo owner/repo --log-failed
-```
-
-## API for Advanced Queries
-
-The `gh api` command is useful for accessing data not available through other subcommands.
-
-Get PR with specific fields:
-```bash
-gh api repos/owner/repo/pulls/55 --jq '.title, .state, .user.login'
-```
-
-## JSON Output
-
-Most commands support `--json` for structured output. You can use `--jq` to filter:
+## 安装
 
 ```bash
-gh issue list --repo owner/repo --json number,title --jq '.[] | "\(.number): \(.title)"'
+npx clawhub install github
 ```
+
+## 使用示例
+
+```bash
+# 基本用法
+openclaw run github --help
+```
+
+## 来源信息
+
+- **数据源**: ClawHub
+- **原始作者**: Peter Steinberger
+- **同步时间**: 2026-04-02 16:10:51
+- **原始链接**: https://clawhub.ai/skills/github
+
+---
+
+*此技能由 Multi-Source Skills Auto Sync 系统自动同步*

@@ -1,0 +1,30 @@
+{
+  "name": "landing-page",
+  "version": "1.0.0",
+  "description": "落地页优化",
+  "author": "coreyhaines31 (synced from marketing)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-marketing",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🌐"
+    },
+    "source": {
+      "name": "Marketing Skills",
+      "url": "https://github.com/coreyhaines31/marketingSkills/landing-page",
+      "rank": 5,
+      "downloads": 8000,
+      "rating": 4.4
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

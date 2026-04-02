@@ -1,29 +1,30 @@
 {
   "name": "find-skills",
   "version": "1.0.0",
-  "description": "Skill discovery and management tool - search, install, update skills from ClawHub and GitHub",
-  "homepage": "https://www.clawhub.ai",
-  "author": "JimLiuxinghai (cloned by yanjiayi-bd)",
+  "description": "Skill discovery",
+  "author": "JimLiuxinghai (synced from clawhub)",
   "license": "MIT",
   "type": "skill",
-  "tags": ["skill-discovery", "package-manager", "clawhub", "cli", "clawhub-top10"],
+  "tags": [
+    "auto-sync",
+    "source-clawhub",
+    "top-skills"
+  ],
   "metadata": {
     "clawdbot": {
-      "emoji": "🔍",
-      "requires": {
-        "bins": ["npx"]
-      },
-      "install": [
-        {
-          "id": "skills-cli",
-          "kind": "npm",
-          "pkg": "skills",
-          "label": "Install skills CLI globally"
-        }
-      ]
+      "emoji": "🔎"
+    },
+    "source": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai/skills/find-skills",
+      "rank": 5,
+      "downloads": 30000,
+      "rating": 4.5
     }
   },
   "entry": {
     "prompt": "prompt.md"
-  }
+  },
+  "inputs": {},
+  "outputs": {}
 }

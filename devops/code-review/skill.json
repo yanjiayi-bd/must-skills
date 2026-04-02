@@ -1,0 +1,30 @@
+{
+  "name": "code-review",
+  "version": "1.0.0",
+  "description": "代码审查",
+  "author": "Anthropic (synced from anthropic)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-anthropic",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "👀"
+    },
+    "source": {
+      "name": "Anthropic Official",
+      "url": "https://github.com/anthropic/skills/code-review",
+      "rank": 5,
+      "downloads": 30000,
+      "rating": 4.7
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

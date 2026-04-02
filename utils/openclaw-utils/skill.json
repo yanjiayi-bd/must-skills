@@ -1,0 +1,30 @@
+{
+  "name": "openclaw-utils",
+  "version": "1.0.0",
+  "description": "OpenClaw 工具集",
+  "author": "Community (synced from github_community)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-github_community",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "🔧"
+    },
+    "source": {
+      "name": "GitHub Community",
+      "url": "https://github.com/openclaw-community/skills/utils",
+      "rank": 1,
+      "downloads": 15000,
+      "rating": 4.5
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

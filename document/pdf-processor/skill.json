@@ -1,0 +1,30 @@
+{
+  "name": "pdf-processor",
+  "version": "1.0.0",
+  "description": "PDF 文档处理",
+  "author": "Anthropic (synced from anthropic)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-anthropic",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📄"
+    },
+    "source": {
+      "name": "Anthropic Official",
+      "url": "https://github.com/anthropic/skills/pdf-processor",
+      "rank": 1,
+      "downloads": 50000,
+      "rating": 4.9
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

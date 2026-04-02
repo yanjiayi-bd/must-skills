@@ -1,22 +1,38 @@
-# Sonos CLI
+# sonoscli
 
-Use `sonos` to control Sonos speakers on the local network.
+> 来源: ClawHub
+> 排名: #8
+> 下载量: 20,000
+> 评分: 4.3/5.0
 
-## Quick start
+## 描述
 
-- `sonos discover`
-- `sonos status --name "Kitchen"`
-- `sonos play|pause|stop --name "Kitchen"`
-- `sonos volume set 15 --name "Kitchen"`
+Sonos control
 
-## Common tasks
+## 功能
 
-- Grouping: `sonos group status|join|unjoin|party|solo`
-- Favorites: `sonos favorites list|open`
-- Queue: `sonos queue list|play|clear`
-- Spotify search (via SMAPI): `sonos smapi search --service "Spotify" --category tracks "query"`
+此技能自动从 ClawHub 同步。
 
-## Notes
+## 安装
 
-- If SSDP fails, specify `--ip <speaker-ip>`.
-- Spotify Web API search is optional and requires `SPOTIFY_CLIENT_ID/SECRET`.
+```bash
+npx clawhub install sonoscli
+```
+
+## 使用示例
+
+```bash
+# 基本用法
+openclaw run sonoscli --help
+```
+
+## 来源信息
+
+- **数据源**: ClawHub
+- **原始作者**: Peter Steinberger
+- **同步时间**: 2026-04-02 16:10:51
+- **原始链接**: https://clawhub.ai/skills/sonoscli
+
+---
+
+*此技能由 Multi-Source Skills Auto Sync 系统自动同步*

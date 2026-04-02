@@ -1,0 +1,104 @@
+{
+  "version": "2.1.0",
+  "description": "多数据源技能同步配置",
+  "sources": {
+    "clawhub": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai",
+      "priority": 1,
+      "enabled": true,
+      "description": "AI Agent 的「App Store」，10,322+ Skill",
+      "api_endpoint": "https://clawhub.ai/api/skills"
+    },
+    "cocoloop": {
+      "name": "CocoLoop",
+      "url": "https://hub.cocoloop.cn",
+      "priority": 2,
+      "enabled": true,
+      "description": "国内最大 OpenClaw Skills 商店，5,074+ 合规 Skill",
+      "api_endpoint": "https://hub.cocoloop.cn/api/skills"
+    },
+    "tencent_skillhub": {
+      "name": "Tencent SkillHub",
+      "url": "https://skillhub.tencent.com",
+      "priority": 3,
+      "enabled": true,
+      "description": "腾讯官方 Skills 平台，企业级高质量 Skill",
+      "api_endpoint": "https://skillhub.tencent.com/api/v1/skills"
+    },
+    "skills_sh": {
+      "name": "skills.sh",
+      "url": "https://skills.sh",
+      "priority": 4,
+      "enabled": true,
+      "description": "Vercel Labs 维护的开源平台，Top 10 安装量超 10 万次",
+      "api_endpoint": "https://skills.sh/api/v1/skills"
+    },
+    "anthropic": {
+      "name": "Anthropic Official",
+      "url": "https://github.com/anthropic/skills",
+      "priority": 5,
+      "enabled": true,
+      "description": "Anthropic 官方出品的高质量 Skill"
+    },
+    "marketing": {
+      "name": "Marketing Skills",
+      "url": "https://github.com/coreyhaines31/marketingSkills",
+      "priority": 6,
+      "enabled": true,
+      "description": "营销专用 Skills，23 个营销相关 Skill"
+    },
+    "baoyu": {
+      "name": "Baoyu Skills",
+      "url": "https://github.com/jimliu/baoyu-skills",
+      "priority": 7,
+      "enabled": true,
+      "description": "中文友好型 Skills，本土化场景"
+    },
+    "clawhub_category": {
+      "name": "ClawHub Category Top",
+      "url": "https://clawhub.ai/categories",
+      "priority": 8,
+      "enabled": true,
+      "description": "ClawHub 细分领域 Top Skills 榜单"
+    },
+    "github_community": {
+      "name": "GitHub Community",
+      "url": "https://github.com/openclaw-community/skills",
+      "priority": 9,
+      "enabled": true,
+      "description": "开源社区维护的 OpenClaw 兼容 Skill"
+    },
+    "vercel_labs": {
+      "name": "Vercel Labs",
+      "url": "https://github.com/vercel-labs/skills",
+      "priority": 10,
+      "enabled": true,
+      "description": "Vercel 官方出品，开发者高频使用"
+    }
+  },
+  "sync_settings": {
+    "schedule": "0 9 * * 1",
+    "timezone": "Asia/Shanghai",
+    "max_skills_per_source": 10,
+    "auto_install": true,
+    "auto_push": true,
+    "generate_report": true
+  },
+  "categories": {
+    "core": "核心工具",
+    "productivity": "生产力工具",
+    "devops": "开发运维",
+    "feishu": "飞书生态",
+    "media": "多媒体处理",
+    "social": "社交媒体",
+    "marketing": "营销推广",
+    "finance": "金融理财",
+    "data": "数据处理",
+    "automation": "自动化",
+    "document": "文档处理",
+    "content": "内容创作",
+    "design": "设计工具",
+    "utils": "基础工具"
+  }
+}

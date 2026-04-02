@@ -1,0 +1,30 @@
+{
+  "name": "alipay",
+  "version": "1.0.0",
+  "description": "支付宝",
+  "author": "CocoLoop (synced from cocoloop)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-cocoloop",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "💳"
+    },
+    "source": {
+      "name": "CocoLoop",
+      "url": "https://hub.cocoloop.cn/skills/alipay",
+      "rank": 10,
+      "downloads": 6000,
+      "rating": 4.2
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

@@ -1,30 +1,30 @@
 {
   "name": "summarize",
   "version": "1.0.0",
-  "description": "Summarize URLs or files with the summarize CLI (web, PDFs, images, audio, YouTube).",
-  "homepage": "https://summarize.sh",
-  "author": "Peter Steinberger (cloned by yanjiayi-bd)",
+  "description": "Content summarization",
+  "author": "Peter Steinberger (synced from clawhub)",
   "license": "MIT",
   "type": "skill",
-  "tags": ["summarize", "content", "extraction", "nlp", "clawhub-top10"],
+  "tags": [
+    "auto-sync",
+    "source-clawhub",
+    "top-skills"
+  ],
   "metadata": {
     "clawdbot": {
-      "emoji": "🧾",
-      "requires": {
-        "bins": ["summarize"]
-      },
-      "install": [
-        {
-          "id": "brew",
-          "kind": "brew",
-          "formula": "steipete/tap/summarize",
-          "bins": ["summarize"],
-          "label": "Install summarize (brew)"
-        }
-      ]
+      "emoji": "📝"
+    },
+    "source": {
+      "name": "ClawHub",
+      "url": "https://clawhub.ai/skills/summarize",
+      "rank": 6,
+      "downloads": 28000,
+      "rating": 4.4
     }
   },
   "entry": {
     "prompt": "prompt.md"
-  }
+  },
+  "inputs": {},
+  "outputs": {}
 }

@@ -1,0 +1,30 @@
+{
+  "name": "seo-audit",
+  "version": "1.5.0",
+  "description": "SEO 审计",
+  "author": "Vercel Labs (synced from skills.sh)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-skills.sh",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📊"
+    },
+    "source": {
+      "name": "skills.sh",
+      "url": "https://skills.sh/seo-audit",
+      "rank": 2,
+      "downloads": 80000,
+      "rating": 4.8
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

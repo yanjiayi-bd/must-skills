@@ -314,24 +314,49 @@ sonoscli discover
 
 ## 🔄 自动同步系统
 
-本项目配备完整的自动化系统：
+本项目配备完整的多数据源自动化系统，从 **10 个主流 Skills 市场/平台** 聚合热门技能：
+
+### 📡 数据源（按优先级排序）
+
+| 优先级 | 数据源 | 技能数量 | 描述 |
+|--------|--------|----------|------|
+| #1 | **ClawHub** | 10,322+ | AI Agent 的「App Store」，全球最大 |
+| #2 | **CocoLoop** | 5,074+ | 国内最大 OpenClaw Skills 商店，合规友好 |
+| #3 | **Tencent SkillHub** | 企业级 | 腾讯官方 Skills 平台，高质量 Skill |
+| #4 | **skills.sh** | 未知 | Vercel Labs 维护的开源平台 |
+| #5 | **Anthropic** | 官方 | Anthropic 官方出品，高质量 |
+| #6 | **Marketing** | 23 | coreyhaines31 营销专用 Skills |
+| #7 | **Baoyu** | 中文 | jimliu 中文友好型 Skills |
+| #8 | **ClawHub Category** | 各领域 Top | ClawHub 细分领域榜单 |
+| #9 | **GitHub Community** | 社区 | 开源社区 OpenClaw Skills |
+| #10 | **Vercel Labs** | 官方 | Vercel 官方开发者工具 |
+
+### ⏰ 自动化任务
 
 | 功能 | 说明 | 调度时间 |
 |------|------|---------|
-| 技能同步 | 从 ClawHub 同步 Top 10 | 每周一 09:00 |
+| 多源同步 | 从 10 个数据源聚合 Top Skills | 每周一 09:00 (北京时间) |
 | 完整性检查 | 检测技能完整性 | 每次同步时 |
 | 版本追踪 | 记录技能版本变化 | 实时 |
 | GitHub 推送 | 自动提交变更 | 每次同步后 |
 
+### 🚀 手动同步
+
 ```bash
-# 手动触发同步
-python3 scripts/clawhub_sync.py
+# 同步所有数据源
+python3 scripts/multi_source_sync.py
+
+# 或使用 Shell 脚本
+./scripts/multi-source-sync.sh
+
+# 仅同步指定数据源
+./scripts/multi-source-sync.sh clawhub,tencent_skillhub,cocoloop
 
 # 查看追踪状态
 cat .skill-track.json | jq '.stats'
 
-# 查看完整性报告
-cat INTEGRITY_REPORT.md
+# 查看同步报告
+cat SYNC_REPORT.md
 ```
 
 ---

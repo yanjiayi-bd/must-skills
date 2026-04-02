@@ -1,0 +1,30 @@
+{
+  "name": "tencent-meeting",
+  "version": "1.5.0",
+  "description": "腾讯会议集成",
+  "author": "Tencent (synced from tencent_skillhub)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-tencent_skillhub",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📹"
+    },
+    "source": {
+      "name": "Tencent SkillHub",
+      "url": "https://skillhub.tencent.com/skills/tencent-meeting",
+      "rank": 2,
+      "downloads": 45000,
+      "rating": 4.8
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

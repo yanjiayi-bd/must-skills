@@ -1,0 +1,30 @@
+{
+  "name": "ppt-creator",
+  "version": "1.0.0",
+  "description": "PPT 创建器",
+  "author": "Anthropic (synced from anthropic)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-anthropic",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "📊"
+    },
+    "source": {
+      "name": "Anthropic Official",
+      "url": "https://github.com/anthropic/skills/ppt-creator",
+      "rank": 3,
+      "downloads": 40000,
+      "rating": 4.8
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

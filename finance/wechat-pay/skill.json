@@ -1,0 +1,30 @@
+{
+  "name": "wechat-pay",
+  "version": "1.0.0",
+  "description": "微信支付",
+  "author": "CocoLoop (synced from cocoloop)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-cocoloop",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "💳"
+    },
+    "source": {
+      "name": "CocoLoop",
+      "url": "https://hub.cocoloop.cn/skills/wechat-pay",
+      "rank": 9,
+      "downloads": 7000,
+      "rating": 4.3
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}

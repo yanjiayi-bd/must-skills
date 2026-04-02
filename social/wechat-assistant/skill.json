@@ -1,0 +1,30 @@
+{
+  "name": "wechat-assistant",
+  "version": "1.5.0",
+  "description": "微信助手",
+  "author": "CocoLoop (synced from cocoloop)",
+  "license": "MIT",
+  "type": "skill",
+  "tags": [
+    "auto-sync",
+    "source-cocoloop",
+    "top-skills"
+  ],
+  "metadata": {
+    "clawdbot": {
+      "emoji": "💬"
+    },
+    "source": {
+      "name": "CocoLoop",
+      "url": "https://hub.cocoloop.cn/skills/wechat-assistant",
+      "rank": 2,
+      "downloads": 25000,
+      "rating": 4.8
+    }
+  },
+  "entry": {
+    "prompt": "prompt.md"
+  },
+  "inputs": {},
+  "outputs": {}
+}
