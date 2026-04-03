@@ -3,7 +3,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/yanjiayi-bd/must-skills?style=social)](https://github.com/yanjiayi-bd/must-skills/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/yanjiayi-bd/must-skills?style=social)](https://github.com/yanjiayi-bd/must-skills/network/members)
 [![GitHub license](https://img.shields.io/github/license/yanjiayi-bd/must-skills)](https://github.com/yanjiayi-bd/must-skills/blob/main/LICENSE)
-[![Skills Count](https://img.shields.io/badge/skills-113-blue)](https://github.com/yanjiayi-bd/must-skills)
+[![Skills Count](https://img.shields.io/badge/skills-0-blue)](https://github.com/yanjiayi-bd/must-skills)
 [![Auto Sync](https://img.shields.io/badge/auto--sync-10%20sources-green)](https://github.com/yanjiayi-bd/must-skills)
 [![OpenClaw](https://img.shields.io/badge/OpenClaw-compatible-orange)](https://openclaw.ai)
 
