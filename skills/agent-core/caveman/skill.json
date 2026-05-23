@@ -1,0 +1,29 @@
+{
+  "name": "caveman",
+  "version": "1.0.0",
+  "description": ">",
+  "author": "matt-pocock",
+  "license": "MIT",
+  "type": "skill",
+  "category": "agent-core",
+  "tags": [
+    "agent-core"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

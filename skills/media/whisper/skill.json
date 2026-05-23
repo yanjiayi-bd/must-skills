@@ -1,0 +1,36 @@
+{
+  "name": "whisper",
+  "version": "1.0.0",
+  "description": "OpenAI Whisper",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "media",
+  "tags": [
+    "media",
+    "media",
+    "media",
+    "whisper",
+    "speech-to-text",
+    "audio",
+    "ai",
+    "local"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

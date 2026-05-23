@@ -1,0 +1,35 @@
+{
+  "name": "skill-evaluator",
+  "version": "1.0.0",
+  "description": "Role: AI Skill 价值评估师",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "agent-core",
+  "tags": [
+    "agent-core",
+    "agent-core",
+    "agent-core",
+    "evaluate",
+    "recommendation",
+    "value",
+    "skill"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

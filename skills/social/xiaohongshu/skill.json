@@ -1,0 +1,34 @@
+{
+  "name": "xiaohongshu",
+  "version": "1.0.0",
+  "description": "小红书 Automation",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "social",
+  "tags": [
+    "social",
+    "xiaohongshu",
+    "rednote",
+    "social-media",
+    "automation",
+    "china"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

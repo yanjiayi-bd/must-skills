@@ -1,0 +1,29 @@
+{
+  "name": "using-superpowers",
+  "version": "1.0.0",
+  "description": "Use when starting any conversation - establishes how to find and use skills, requiring Skill tool invocation before ANY response including clarifying questions",
+  "author": "matt-pocock",
+  "license": "MIT",
+  "type": "skill",
+  "category": "agent-core",
+  "tags": [
+    "agent-core"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

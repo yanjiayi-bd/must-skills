@@ -1,0 +1,29 @@
+{
+  "name": "systematic-debugging",
+  "version": "1.0.0",
+  "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+  "author": "matt-pocock",
+  "license": "MIT",
+  "type": "skill",
+  "category": "coding",
+  "tags": [
+    "coding"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

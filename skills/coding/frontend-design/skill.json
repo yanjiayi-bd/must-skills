@@ -1,0 +1,36 @@
+{
+  "name": "frontend-design",
+  "version": "1.0.0",
+  "description": "Frontend Design",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "coding",
+  "tags": [
+    "coding",
+    "coding",
+    "coding",
+    "coding",
+    "frontend",
+    "design",
+    "react",
+    "vue"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

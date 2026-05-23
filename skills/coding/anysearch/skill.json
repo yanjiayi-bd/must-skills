@@ -1,0 +1,27 @@
+{
+  "name": "anysearch",
+  "version": "2.0.0",
+  "description": "Real-time search engine supporting web search, vertical domain search, parallel batch search, and URL content extraction.",
+  "author": "AnySearch Team",
+  "license": "MIT",
+  "type": "skill",
+  "category": "coding",
+  "tags": ["search", "web", "api", "tool"],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

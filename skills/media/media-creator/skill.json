@@ -1,0 +1,36 @@
+{
+  "name": "media-creator",
+  "version": "1.0.0",
+  "description": "创小搭 - 音视频处理",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "media",
+  "tags": [
+    "media",
+    "media",
+    "media",
+    "media",
+    "video",
+    "audio",
+    "creator",
+    "social-media"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

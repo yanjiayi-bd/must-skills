@@ -1,0 +1,29 @@
+{
+  "name": "brainstorming",
+  "version": "1.0.0",
+  "description": "You MUST use this before any creative work - creating features, building components, adding functionality, or modifying behavior. Explores user intent, requirements and design before implementation.",
+  "author": "matt-pocock",
+  "license": "MIT",
+  "type": "skill",
+  "category": "productivity",
+  "tags": [
+    "productivity"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

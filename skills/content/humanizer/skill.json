@@ -1,0 +1,36 @@
+{
+  "name": "humanizer",
+  "version": "1.0.0",
+  "description": "Humanizer",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "content",
+  "tags": [
+    "content",
+    "content",
+    "content",
+    "humanizer",
+    "ai-detection",
+    "writing",
+    "content",
+    "nlp"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "name": "geo-writer",
+  "version": "1.0.0",
+  "description": "GEO Writer",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "content",
+  "tags": [
+    "content",
+    "content",
+    "content",
+    "seo",
+    "geo",
+    "content",
+    "writing",
+    "marketing"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

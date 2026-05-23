@@ -1,0 +1,36 @@
+{
+  "name": "nano-banana-pro",
+  "version": "1.0.0",
+  "description": "Role: AI 图像生成专家",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "media",
+  "tags": [
+    "media",
+    "media",
+    "media",
+    "image",
+    "generation",
+    "ai",
+    "gemini",
+    "multimodal"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

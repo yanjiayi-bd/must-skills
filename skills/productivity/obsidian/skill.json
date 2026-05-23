@@ -1,0 +1,36 @@
+{
+  "name": "obsidian",
+  "version": "1.0.0",
+  "description": "Obsidian",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "productivity",
+    "productivity",
+    "obsidian",
+    "notes",
+    "markdown",
+    "pkm",
+    "knowledge"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

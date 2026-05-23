@@ -1,0 +1,36 @@
+{
+  "name": "notion",
+  "version": "1.0.0",
+  "description": "Notion",
+  "author": "must-skills",
+  "license": "MIT",
+  "type": "skill",
+  "category": "productivity",
+  "tags": [
+    "productivity",
+    "productivity",
+    "productivity",
+    "notion",
+    "notes",
+    "database",
+    "productivity",
+    "api"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}
