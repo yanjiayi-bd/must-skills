@@ -1,7 +1,7 @@
 # Must-Skills — AI 时代精选技能
 
 [![Skills](https://img.shields.io/badge/core--skills-11-blue)](./skills/core)
-[![Platform](https://img.shields.io/badge/platform--skills-5-green)](./skills/platforms)
+[![Platform](https://img.shields.io/badge/platform--skills-7-green)](./skills/platforms)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 > **不是"所有有用的"，是"这个场景下最好用的那个"**
@@ -35,10 +35,12 @@ skills/
 │   ├── architecture/  # 架构优化
 │   └── ai-collaboration/  # AI 协作
 │
-└── platforms/      # 平台专用（5个）
+└── platforms/      # 平台专用（7个）
     ├── china/
-    │   ├── xiaohongshu/   # 小红书创作
-    │   └── geo-writer/    # 地理写作
+    │   ├── xiaohongshu/       # 小红书创作
+    │   ├── geo-writer/        # 地理写作
+    │   ├── weekend-trip-planner/  # 周末自驾游（景点优先）
+    │   └── food-trip-planner/     # 周末美食之旅（餐饮优先）
     └── global/
         ├── notion/        # 知识管理
         ├── obsidian/      # 知识图谱
@@ -70,6 +72,8 @@ skills/
 | 平台 | Skill | 用途 |
 |------|-------|------|
 | **小红书** | [xiaohongshu](./skills/platforms/china/xiaohongshu) | 爆款笔记生成 |
+| **周末自驾游** | [weekend-trip-planner](./skills/platforms/china/weekend-trip-planner) | 15分钟搞定周末行程 |
+| **美食之旅** | [food-trip-planner](./skills/platforms/china/food-trip-planner) | 以吃为主的周末行程 |
 | **Notion** | [notion](./skills/platforms/global/notion) | 知识库自动化 |
 | **Obsidian** | [obsidian](./skills/platforms/global/obsidian) | 知识图谱 |
 | **GitHub** | [github-assistant](./skills/platforms/global/github-assistant) | 开源协作 |
