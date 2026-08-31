@@ -1,0 +1,38 @@
+{
+  "name": "podcast-summary",
+  "version": "2.0.0",
+  "description": "播客内容智能总结：获取原文稿→生成图文融合大纲（文字+飞书画板）→写入飞书文档",
+  "author": "yanjiayi",
+  "license": "MIT",
+  "type": "skill",
+  "category": "content",
+  "tags": [
+    "podcast",
+    "summary",
+    "feishu",
+    "whiteboard",
+    "transcription",
+    "china"
+  ],
+  "dependencies": {
+    "bins": ["lark-cli"],
+    "skills": ["lark-whiteboard"]
+  },
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

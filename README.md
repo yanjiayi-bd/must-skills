@@ -1,7 +1,7 @@
 # Must-Skills — AI 时代精选技能
 
-[![Skills](https://img.shields.io/badge/core--skills-11-blue)](./skills/core)
-[![Platform](https://img.shields.io/badge/platform--skills-7-green)](./skills/platforms)
+[![Skills](https://img.shields.io/badge/core--skills-13-blue)](./skills/core)
+[![Platform](https://img.shields.io/badge/platform--skills-9-green)](./skills/platforms)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 > **不是"所有有用的"，是"这个场景下最好用的那个"**
@@ -12,7 +12,7 @@
 
 | 问题 | 现状 | Must-Skills 方案 |
 |------|------|------------------|
-| 选择困难 | GitHub 1,400+ skills | 只留 16 个精选 |
+| 选择困难 | GitHub 1,400+ skills | 只留精选 |
 | 不会用 | 安装了不知道怎么触发 | 每个配 Before vs After |
 | 质量参差 | 试了 10 个，9 个不好用 | 实战验证 + 数据说话 |
 
@@ -22,7 +22,7 @@
 
 ```
 skills/
-├── core/           # 场景通用（11个）
+├── core/           # 场景通用（13个）
 │   ├── debugging/     # Bug 定位
 │   ├── planning/      # 计划制定
 │   ├── thinking/      # 深度思考
@@ -33,14 +33,18 @@ skills/
 │   ├── testing/       # 测试驱动
 │   ├── review/        # 代码审查
 │   ├── architecture/  # 架构优化
-│   └── ai-collaboration/  # AI 协作
+│   ├── ai-collaboration/  # AI 协作
+│   ├── big-project-guide/ # 大项目长对话优化
+│   └── self-evolve/      # 从犯错中提炼规则
 │
-└── platforms/      # 平台专用（7个）
+└── platforms/      # 平台专用（9个）
     ├── china/
     │   ├── xiaohongshu/       # 小红书创作
     │   ├── geo-writer/        # 地理写作
     │   ├── weekend-trip-planner/  # 周末自驾游（景点优先）
-    │   └── food-trip-planner/     # 周末美食之旅（餐饮优先）
+    │   ├── food-trip-planner/     # 周末美食之旅（餐饮优先）
+    │   ├── podcast-summary/      # 播客内容智能总结
+    │   └── video-maker/          # 技术深度讲解视频制作
     └── global/
         ├── notion/        # 知识管理
         ├── obsidian/      # 知识图谱
@@ -64,6 +68,8 @@ skills/
 | **代码审查** | [review](./skills/core/review) | Review 轮次 3→1 |
 | **架构优化** | [architecture](./skills/core/architecture) | 安全重构 |
 | **AI 协作** | [ai-collaboration](./skills/core/ai-collaboration) | 10x 速度 |
+| **大项目优化** | [big-project-guide](./skills/core/big-project-guide) | 上下文丢失→文件持久化 |
+| **自我进化** | [self-evolve](./skills/core/self-evolve) | "下次注意"→可执行规则 |
 
 ---
 
@@ -74,6 +80,8 @@ skills/
 | **小红书** | [xiaohongshu](./skills/platforms/china/xiaohongshu) | 爆款笔记生成 |
 | **周末自驾游** | [weekend-trip-planner](./skills/platforms/china/weekend-trip-planner) | 15分钟搞定周末行程 |
 | **美食之旅** | [food-trip-planner](./skills/platforms/china/food-trip-planner) | 以吃为主的周末行程 |
+| **播客总结** | [podcast-summary](./skills/platforms/china/podcast-summary) | 播客→图文融合飞书文档 |
+| **视频制作** | [video-maker](./skills/platforms/china/video-maker) | 脚本→素材→合成一站式 |
 | **Notion** | [notion](./skills/platforms/global/notion) | 知识库自动化 |
 | **Obsidian** | [obsidian](./skills/platforms/global/obsidian) | 知识图谱 |
 | **GitHub** | [github-assistant](./skills/platforms/global/github-assistant) | 开源协作 |

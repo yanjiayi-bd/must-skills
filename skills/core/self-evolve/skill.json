@@ -1,0 +1,33 @@
+{
+  "name": "self-evolve",
+  "version": "1.0.0",
+  "description": "从犯错中提炼规则的流程：觉察→5-Why深挖→固化→活化。失败先停不换方法，挖到L3模式原因才固化，产出可执行规则存memory",
+  "author": "yanjiayi",
+  "license": "MIT",
+  "type": "skill",
+  "category": "thinking",
+  "tags": [
+    "reflection",
+    "5-why",
+    "rules",
+    "memory",
+    "self-improvement"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

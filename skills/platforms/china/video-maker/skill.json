@@ -1,0 +1,39 @@
+{
+  "name": "video-maker",
+  "version": "1.2.0",
+  "description": "制作视频：从脚本撰写到视频合成的一站式流程。支持中文旁白、Pexels免费素材库、信息图生成、FFmpeg合成",
+  "author": "yanjiayi",
+  "license": "MIT",
+  "type": "skill",
+  "category": "content",
+  "tags": [
+    "video",
+    "ffmpeg",
+    "tts",
+    "pexels",
+    "infographic",
+    "china"
+  ],
+  "dependencies": {
+    "bins": ["ffmpeg", "python3", "curl"],
+    "python_packages": ["matplotlib", "edge-tts"],
+    "env_vars": ["PEXELS_API_KEY"]
+  },
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}

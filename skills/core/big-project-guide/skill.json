@@ -1,0 +1,34 @@
+{
+  "name": "big-project-guide",
+  "version": "1.1.0",
+  "description": "大项目 Claude Code 长对话优化指南。六大手段：CLAUDE.md 持久化、Plan 文件、Notes 即时写入、Agent 子代理并行、适时 compact、减少回看",
+  "author": "yanjiayi",
+  "license": "MIT",
+  "type": "skill",
+  "category": "project-management",
+  "tags": [
+    "project",
+    "planning",
+    "agent",
+    "worktree",
+    "compact",
+    "claude-code"
+  ],
+  "agents": {
+    "claude-code": {
+      "compatible": true,
+      "entry": "claude-code/CLAUDE.md"
+    },
+    "codex": {
+      "compatible": true,
+      "entry": "prompt.md"
+    },
+    "openclaw": {
+      "compatible": true,
+      "entry": "prompt.md"
+    }
+  },
+  "entry": {
+    "default": "prompt.md"
+  }
+}
