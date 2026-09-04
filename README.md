@@ -1,6 +1,6 @@
 # Must-Skills — AI 时代精选技能
 
-[![Skills](https://img.shields.io/badge/core--skills-13-blue)](./skills/core)
+[![Skills](https://img.shields.io/badge/core--skills-14-blue)](./skills/core)
 [![Platform](https://img.shields.io/badge/platform--skills-9-green)](./skills/platforms)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
@@ -22,7 +22,7 @@
 
 ```
 skills/
-├── core/           # 场景通用（13个）
+├── core/           # 场景通用（14个）
 │   ├── debugging/     # Bug 定位
 │   ├── planning/      # 计划制定
 │   ├── thinking/      # 深度思考
@@ -35,7 +35,8 @@ skills/
 │   ├── architecture/  # 架构优化
 │   ├── ai-collaboration/  # AI 协作
 │   ├── big-project-guide/ # 大项目长对话优化
-│   └── self-evolve/      # 从犯错中提炼规则
+│   ├── self-evolve/      # 从犯错中提炼规则
+│   └── diagram-maker/    # AI 画图工具（18种图表）
 │
 └── platforms/      # 平台专用（9个）
     ├── china/
@@ -70,6 +71,7 @@ skills/
 | **AI 协作** | [ai-collaboration](./skills/core/ai-collaboration) | 10x 速度 |
 | **大项目优化** | [big-project-guide](./skills/core/big-project-guide) | 上下文丢失→文件持久化 |
 | **自我进化** | [self-evolve](./skills/core/self-evolve) | "下次注意"→可执行规则 |
+| **AI 画图** | [diagram-maker](./skills/core/diagram-maker) | 一句话→18种图表自动路由→交付 |
 
 ---
 
